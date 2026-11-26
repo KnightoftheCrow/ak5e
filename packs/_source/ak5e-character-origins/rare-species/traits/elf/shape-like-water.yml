@@ -1,0 +1,124 @@
+folder: NdyuQpAef4n8Z7IR
+name: Shape Like Water
+type: feat
+_id: VONeO0rOre6J6ZjR
+img: icons/magic/water/water-drop-swirl-blue.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <h3>Shape Like Water</h3><p>The pecularities of the Elves are not well
+      documented, for Elves themselves are not well documented. For those that
+      do venture away from their ancestral home, they often raise more questions
+      that they answer; what is an Elf?</p><p>You can squeeze through a space as
+      narrow as 1 inch wide, provided you are wearing no Armour and carrying
+      nothing. You have Advantage on Ability Checks and Saving Throws you make
+      to avoid or escape a grapple.</p><hr><p><strong>Automated.</strong></p>
+    chat: ''
+  identifier: shape-like-water
+  source:
+    revision: 1
+    rules: '2024'
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+  properties: []
+  requirements: ''
+  type:
+    value: race
+    subtype: ''
+effects:
+  - name: Advantage against Grappled
+    img: icons/magic/water/water-drop-swirl-blue.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.VONeO0rOre6J6ZjR
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: flags.automated-conditions-5e.save.advantage
+          type: ac5e
+          value: riderStatuses.grappled
+          phase: initial
+          _id: yrYEebqh7JcSj1Dt
+          conditions: '{}'
+          replacement: ''
+          priority: null
+        - key: flags.automated-conditions-5e.check.advantage
+          type: ac5e
+          value: riderStatuses.grappled
+          phase: initial
+          conditions: '{}'
+          replacement: ''
+          priority: null
+          _id: JSfXdS1iZVs6ge6d
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: FctYW50I98aHTLwp
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.VONeO0rOre6J6ZjR
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: ''
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1795724164337
+      modifiedTime: 1795724195605
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!VONeO0rOre6J6ZjR.FctYW50I98aHTLwp'
+sort: 400000
+ownership:
+  default: 0
+  RpHe2CXmeL3aouDm: 3
+  5XlrCO2NlPtd4MFQ: 3
+flags: {}
+_stats:
+  coreVersion: '14.369'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1795721345794
+  modifiedTime: 1795724207464
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!VONeO0rOre6J6ZjR'

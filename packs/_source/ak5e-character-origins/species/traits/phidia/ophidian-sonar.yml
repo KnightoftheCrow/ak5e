@@ -222,14 +222,22 @@ effects:
     _id: uWGYVsQenigthhSa
     type: base
     system:
-      changes: []
+      changes:
+        - key: system.attributes.senses.ranges.tremorsense
+          type: override
+          value: 100
+          phase: initial
+          _id: oTXk3dAak3lpSYOS
+          conditions: '{}'
+          replacement: ''
+          priority: null
       origin:
         item: Compendium.ak5e.ak5e-character-origins.Item.xTCaK297EL7zunXZ
     disabled: false
     duration:
       value: null
       units: seconds
-      expiry: null
+      expiry: sourceStart
       expired: false
     description: ''
     tint: '#ffffff'
@@ -251,20 +259,21 @@ effects:
         dontApply: false
         durationExpression: ''
         macroRepeat: none
-        specialDuration:
-          - turnStartSource
+        specialDuration: []
+        applicationMode: default
+        expiryMode: default
       core:
         overlay: false
     _stats:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
       createdTime: 1791733083675
-      modifiedTime: 1791733083675
+      modifiedTime: 1795724302372
     showIcon: 2
     start: null
     folder: null
