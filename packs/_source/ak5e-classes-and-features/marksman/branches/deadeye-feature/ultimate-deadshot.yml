@@ -14,16 +14,17 @@ system:
     value: >-
       <p>You never miss a target. Your name will enter the history books of
       sharpshooters. You now additionally gain the following benefits while in
-      Deadshot State:</p><p><strong>Killchain</strong>. If you reduce a Creature
-      to 0 Hit Points with a Ranged Attack, your next usage of your Deadshot
-      Feature may be performed without expending your Bonus
-      Action.</p><p><strong>Nevermiss.</strong> When you make a Ranged Attack
-      Roll, if the result on the d20 is less than the Ability Modifier used for
-      the Attack + your Proficiency Bonus (not doubled by Unerring Accuracy), it
-      instead becomes that value.</p><p><strong>Partially Automated:
-      </strong>Nevermiss is Automated; Killchain cannot be.</p>
+      Deadshot State:</p><ul><li><p><strong>Killchain</strong>. If you reduce a
+      Creature to 0 Hit Points with a Ranged Attack, your next usage of your
+      Deadshot Feature may be performed without expending your Bonus
+      Action.</p></li><li><p><strong>Nevermiss.</strong> When you make a Ranged
+      Attack Roll, if the result on the d20 is less than the Ability Modifier
+      used for the Attack + your Proficiency Bonus (not doubled by Unerring
+      Accuracy), it instead becomes that
+      value.</p></li></ul><hr><p><strong>Semi-Automated: </strong>Nevermiss is
+      Automated; Killchain does not need to be.</p>
     chat: ''
-  identifier: ultimate-deadshot-wip
+  identifier: ultimate-deadshot
   source:
     revision: 1
     rules: '2024'
@@ -38,65 +39,7 @@ system:
   type:
     value: class
     subtype: ''
-effects:
-  - name: Ultimate Deadshot
-    img: modules/ak5e/icons/Skill-Spuria1.webp
-    origin: null
-    _id: vZ3X3HYxPlO4lqXy
-    type: base
-    system:
-      changes:
-        - key: flags.automated-conditions-5e.attack.modifier
-          value: >-
-            modifier=min(@abilities.dex.mod+@prof);
-            rollingActor.effects.some(effect => effect.name === 'Deadshot')
-          priority: 20
-          type: custom
-          phase: initial
-          _id: L6z9rifLmu8cDW3b
-          conditions: '{}'
-          replacement: ''
-      origin:
-        item: Item.30hRrtnTxtx0PlLd
-    disabled: false
-    duration:
-      value: null
-      units: seconds
-      expiry: null
-      expired: false
-    description: ''
-    tint: '#ffffff'
-    transfer: true
-    statuses: []
-    sort: 0
-    flags:
-      dnd5e:
-        riders:
-          statuses: []
-      dae:
-        disableCondition: ''
-        stackable: noneName
-        showIcon: false
-        disableIncapacitated: false
-        durationExpression: ''
-        macroRepeat: none
-        specialDuration: []
-      core:
-        overlay: false
-    _stats:
-      compendiumSource: null
-      duplicateSource: null
-      exportSource: null
-      coreVersion: '14.368'
-      systemId: dnd5e
-      systemVersion: 6.0.6
-      createdTime: 1791203553317
-      modifiedTime: 1791733084898
-      lastModifiedBy: 5XlrCO2NlPtd4MFQ
-    start: null
-    showIcon: 1
-    folder: null
-    _key: '!items.effects!30hRrtnTxtx0PlLd.vZ3X3HYxPlO4lqXy'
+effects: []
 sort: 150000
 ownership:
   default: 0
@@ -106,10 +49,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553316
-  modifiedTime: 1791733084898
+  modifiedTime: 1796108439443
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!30hRrtnTxtx0PlLd'

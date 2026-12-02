@@ -1,0 +1,335 @@
+folder: DjSTH0TXN7YZwjfY
+name: Break Their Lines
+type: feat
+_id: WcwBPZTUeEMe0BO6
+img: modules/ak5e/icons/Skill-Executor1.png
+system:
+  activities:
+    UD0MFNxRyYyTn2r0:
+      type: utility
+      name: Break Contact
+      _id: UD0MFNxRyYyTn2r0
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects:
+        - _id: koJ82Kl54V4tt3CJ
+          uuid: null
+          level: {}
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      useConditionText: >-
+        reaction == "isAttacked" &&
+        ["mwak","msak"].includes(activity.actionType)
+      useConditionReason: ''
+      effectConditionText: ''
+      otherActivityId: none
+      macroData:
+        name: ''
+        command: ''
+      ignoreTraits:
+        idi: false
+        idr: false
+        idv: false
+        ida: false
+        idm: false
+      midiProperties:
+        ignoreTraits: []
+        triggeredActivityId: none
+        triggeredActivityConditionText: ''
+        triggeredActivityTargets: targets
+        triggeredActivityRollAs: self
+        triggeredActivityConsume: true
+        triggeredActivityConfigure: true
+        autoConsume: false
+        forceConsumeDialog: default
+        forceRollDialog: default
+        forceDamageDialog: default
+        confirmTargets: default
+        autoTargetType: any
+        autoTargetAction: default
+        automationOnly: false
+        otherActivityCompatible: true
+        otherActivityAsParentType: true
+        identifier: ''
+        displayActivityName: false
+        rollMode: default
+        chooseEffects: false
+        toggleEffect: false
+        ignoreFullCover: false
+        targetMustBeSeen: false
+        removeChatButtons: default
+        magicEffect: false
+        magicDamage: false
+        noConcentrationCheck: false
+        skipConcentrationCheck: false
+        autoCEEffects: default
+      isOverTimeFlag: false
+      overTimeProperties:
+        saveRemoves: true
+        rollAs: target
+        preRemoveConditionText: ''
+        postRemoveConditionText: ''
+      regionBehavior:
+        enabled: false
+        dispositionFilter: -1
+        excludeSource: true
+        oncePerTurn: true
+        wallRestriction: none
+        regionVisibility: 2
+        attachToken: default
+        moveDistance: 0
+        moveDirection: away
+        moveTiming: start
+        templateOrigin: default
+        rules: []
+      regionLight:
+        enabled: false
+        dim: 0
+        bright: 0
+        color: null
+        alpha: 0.5
+        luminosity: 0.5
+        animationType: ''
+        animationSpeed: 5
+        animationIntensity: 5
+      otherActivityAsParentType: true
+  uses:
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+    max: '@prof'
+  advancement: {}
+  description:
+    value: >-
+      <p>You have mastered shooting techniques to better aid you in disrupting
+      the ranks of the enemy, detailed below.</p><ul><li><p><strong>Break
+      Contact.</strong> When a Creature makes a Melee Attack against you, you
+      can make a Ranged Attack against that Creature using a weapon with the
+      Spread Property as a Reaction; if you do so, the Damage of that Attack is
+      halved. Additionally, if you are no longer in the Creature’s Reach after
+      this Attack, the triggering Attack misses you
+      automatically.</p></li><li><p><strong>Gut Shot.</strong> When you make a
+      Point Blank Attack, you can make that Attack a Gut Shot (no Action
+      required). If the Attack hits, it deals additional Damage equal to your
+      Proficiency Bonus, and knocks back that Creature 10 feet. You can use this
+      Feature a number of times equal to your Proficiency Bonus, and regain all
+      expended uses when you complete a Short
+      Rest.</p></li></ul><hr><p><strong>Semi-Automated: </strong>When Break
+      Contact triggers, you must manually make the Attack; the Damage is halved
+      automatically, but the automiss is not. For Gut Shot, you have an Opt In
+      for the additional damage and consuming uses, but it does not cause them
+      to be knocked back.</p>
+    chat: ''
+  identifier: break-their-lines
+  source:
+    revision: 1
+    rules: '2024'
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 4
+  properties: []
+  requirements: ''
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: Gut Shot
+    img: modules/ak5e/icons/Skill-Executor1.png
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-classes-and-features.Item.WcwBPZTUeEMe0BO6
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: flags.automated-conditions-5e.damage.bonus
+          type: ac5e
+          value: >-
+            bonus=@prof; usesCount=Item.break-their-lines, 1; name=Gut Shot;
+            optinId=gut-shot; description=+Prof Damage and 10ft Knockback;
+            addTo=base; optin; actionType.rwak && itemProperties.spd && distance
+            < 15
+          phase: initial
+          _id: lDBnGAnIzbfCmq0z
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: juYFqwfpkcZXMVvW
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-classes-and-features.Item.WcwBPZTUeEMe0BO6
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: ''
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796044924730
+      modifiedTime: 1796044989154
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!WcwBPZTUeEMe0BO6.juYFqwfpkcZXMVvW'
+  - name: Damage of next Attack halved
+    img: modules/ak5e/icons/Skill-Executor1.png
+    system:
+      origin:
+        item: Compendium.ak5e.ak5e-classes-and-features.Item.WcwBPZTUeEMe0BO6
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: flags.automated-conditions-5e.damage.modifier
+          type: ac5e
+          value: modifier=/2; addTo=all; once
+          phase: initial
+          _id: HMMdkG1zl9FpQEaU
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: koJ82Kl54V4tt3CJ
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: turnEnd
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        enableCondition: ''
+        disableCondition: ''
+        stackable: noneName
+        applicationMode: default
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        selfTarget: false
+        selfTargetAlways: false
+        dontApply: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796045040323
+      modifiedTime: 1796045078283
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!WcwBPZTUeEMe0BO6.koJ82Kl54V4tt3CJ'
+sort: 100000
+ownership:
+  default: 0
+flags:
+  dnd5e: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.369'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1791203553261
+  modifiedTime: 1796045164395
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
+_key: '!items!WcwBPZTUeEMe0BO6'

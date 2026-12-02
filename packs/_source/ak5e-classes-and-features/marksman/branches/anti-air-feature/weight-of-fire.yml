@@ -4,152 +4,26 @@ type: feat
 _id: vTm5mXnTRh3dCdje
 img: modules/ak5e/icons/Skill-StormeyeSP1.webp
 system:
-  activities:
-    hHEcX32TGDOHjXgK:
-      type: utility
-      _id: hHEcX32TGDOHjXgK
-      sort: 0
-      activation:
-        type: action
-        override: false
-        condition: ''
-      consumption:
-        scaling:
-          allowed: false
-        spellSlot: true
-        targets:
-          - type: itemUses
-            value: '1'
-            target: ''
-            scaling: {}
-      description:
-        chatFlavor: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-      effects: []
-      flags: {}
-      range:
-        units: self
-        override: false
-        special: ''
-      target:
-        template:
-          contiguous: false
-          units: ft
-          type: ''
-          stationary: false
-        affects:
-          choice: false
-          type: ''
-        override: false
-        prompt: true
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      visibility:
-        level:
-          min: null
-          max: null
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-        identifier: ''
-      roll:
-        prompt: false
-        visible: false
-        name: ''
-        formula: ''
-      useConditionText: ''
-      useConditionReason: ''
-      effectConditionText: ''
-      macroData:
-        name: ''
-        command: ''
-      ignoreTraits:
-        idi: false
-        idr: false
-        idv: false
-        ida: false
-        idm: false
-      midiProperties:
-        ignoreTraits: []
-        triggeredActivityId: none
-        triggeredActivityConditionText: ''
-        triggeredActivityTargets: targets
-        triggeredActivityRollAs: self
-        autoConsume: false
-        forceConsumeDialog: default
-        forceRollDialog: default
-        forceDamageDialog: default
-        confirmTargets: default
-        autoTargetType: any
-        autoTargetAction: default
-        automationOnly: false
-        otherActivityCompatible: true
-        otherActivityAsParentType: true
-        identifier: ''
-        displayActivityName: false
-        rollMode: default
-        chooseEffects: false
-        toggleEffect: false
-        ignoreFullCover: false
-        removeChatButtons: default
-        magicEffect: false
-        magicDamage: false
-        noConcentrationCheck: false
-        skipConcentrationCheck: false
-        autoCEEffects: default
-        triggeredActivityConsume: true
-        triggeredActivityConfigure: true
-      isOverTimeFlag: false
-      overTimeProperties:
-        saveRemoves: true
-        preRemoveConditionText: ''
-        postRemoveConditionText: ''
-        rollAs: target
-      otherActivityId: none
-      otherActivityAsParentType: true
-      name: Reset
-      img: ''
-      regionBehavior:
-        enabled: false
-        dispositionFilter: -1
-        excludeSource: true
-        oncePerTurn: true
-        wallRestriction: none
-        regionVisibility: 2
-        attachToken: default
-        rules: []
-      regionLight:
-        enabled: false
-        dim: 0
-        bright: 0
-        color: null
-        alpha: 0.5
-        luminosity: 0.5
-        animationType: ''
-        animationSpeed: 5
-        animationIntensity: 5
+  activities: {}
   uses:
     spent: 0
     recovery:
       - period: turn
         type: recoverAll
-    max: '1'
+    max: ''
   advancement: {}
   description:
     value: >-
       <p>Quantity has a quality all of its own.</p><p>If you take the Attack
-      Action during your Turn and have Advantage on a Ranged Attack Roll you
-      make, you can forgot the Advantage for that Roll to repeat that Ranged
+      Action during your Turn and have Advantage on a Ranged Weapon Attack Roll
+      you make, you can forgot the Advantage for that Roll to repeat that Ranged
       Attack against the same Creature as part of the same action. You may only
-      use this Feature once per Turn.</p><p><strong>Not automated: </strong>Feat
-      has only usage tracking.</p>
+      use this Feature once per Turn.</p><hr><p><strong>Semi-Automated:
+      </strong>Once per Turn, you can use an Opt-In to forgo Advantage on a
+      Ranged Weapon Attack on which you have Advantage. This does not provide an
+      additional Attack.</p>
     chat: ''
-  identifier: weight-of-fire-wip
+  identifier: weight-of-fire
   source:
     revision: 1
     rules: '2024'
@@ -163,9 +37,72 @@ system:
   requirements: ''
   type:
     value: class
-    subtype: skillPoints
-effects: []
-sort: 200000
+    subtype: ''
+effects:
+  - name: Weight of Fire
+    img: modules/ak5e/icons/Skill-StormeyeSP1.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-classes-and-features.Item.vTm5mXnTRh3dCdje
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: flags.automated-conditions-5e.attack.noAdvantage
+          type: ac5e
+          value: >-
+            name=Weight of Fire; optinId=weight-of-fire-0; description=Forgo
+            Advantage; oncePerTurn; optin; actionType.rwak && hasAdvantage
+          phase: initial
+          _id: k9OCR3pVCM0BKZIu
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: QMzIQEh2R5cwce6T
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-classes-and-features.Item.vTm5mXnTRh3dCdje
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: ''
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1795804468762
+      modifiedTime: 1795804550476
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!vTm5mXnTRh3dCdje.QMzIQEh2R5cwce6T'
+sort: 0
 ownership:
   default: 0
 flags:
@@ -174,10 +111,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553254
-  modifiedTime: 1791203553254
+  modifiedTime: 1795804601129
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!vTm5mXnTRh3dCdje'

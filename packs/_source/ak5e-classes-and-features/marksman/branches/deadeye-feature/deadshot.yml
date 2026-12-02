@@ -28,7 +28,20 @@ system:
         value: ''
       effects:
         - _id: KTZKfV25YX8LQe6w
-          level: {}
+          uuid: null
+          level:
+            min: null
+            max: null
+        - _id: 5PZxm3MCrPlDn5uG
+          uuid: null
+          level:
+            min: 10
+            max: null
+        - _id: T9DZd4HoqoObBEO8
+          uuid: null
+          level:
+            min: 10
+            max: null
       flags: {}
       range:
         units: self
@@ -43,6 +56,7 @@ system:
         affects:
           choice: false
           type: self
+          special: ''
         override: false
         prompt: true
       uses:
@@ -142,13 +156,14 @@ system:
       <p>You may enter Deadshot State as a Bonus Action; Deadshot State ends at
       the end of your Turn, or after you make an Attack. While in Deadshot
       State, your Ranged Attacks gain the following
-      benefits:</p><p><strong>Additional Weapon Damage.</strong> Your Attacks
-      deal an additional die of Weapon Damage.</p><p><strong>Long Range
-      Shooting.</strong> You suffer no penalty for Attacking at Long
-      Range.</p><p><strong>Unerring Accuracy.</strong> Your Proficiency Bonus is
-      doubled for that Attack Roll.</p><p><strong>Automated.</strong></p>
+      benefits:</p><ul><li><p><strong>Long Range Shooting.</strong> You suffer
+      no penalty for Attacking at Long Range.</p></li><li><p><strong>Make it
+      Count.</strong> When you roll to determine Damage dealt, treat any results
+      of 1 or 2 as 3.</p></li><li><p><strong>Unerring Accuracy.</strong> Your
+      Proficiency Bonus is doubled for that Attack
+      Roll.</p></li></ul><hr><p><strong>Automated.</strong></p>
     chat: ''
-  identifier: deadshot-wip
+  identifier: deadshot
   source:
     revision: 1
     rules: '2024'
@@ -173,36 +188,74 @@ effects:
     system:
       changes:
         - key: flags.automated-conditions-5e.attack.bonus
-          type: custom
+          type: ac5e
           value: bonus=@prof; rwak
           phase: initial
           priority: 20
           _id: AH80MOuc98221xT7
           conditions: '{}'
           replacement: ''
-        - key: flags.automated-conditions-5e.aura.range
-          type: custom
-          value: noLongDisadvantage=true
+        - key: flags.automated-conditions-5e.range
+          type: ac5e
+          value: noLongDisadvantage; actionType.rwak; noLongDisadvantage=true
           phase: initial
           priority: 20
           _id: hWRTXd4PIFbzUuT6
           conditions: '{}'
           replacement: ''
         - key: flags.automated-conditions-5e.damage.modifier
-          type: custom
-          value: modifier=min3; rwak
+          type: ac5e
+          value: modifier=min3; addTo=all; rwak
           phase: initial
           priority: 20
           _id: edP9bpSlhEVyEEDq
           conditions: '{}'
           replacement: ''
+        - key: flags.automated-conditions-5e.damage.bonus
+          type: ac5e
+          value: >-
+            bonus=999[none]; name=Deathblow; description=Executes Creatures with
+            HP < Your Marksman Level; nonEffectActor.attributes.hp.value <
+            effectActor.level && hasAttack && effectActor.level >= 15
+          phase: initial
+          _id: ynTjqLHHV1NfA1O1
+          conditions: '{}'
+          replacement: ''
+          priority: null
+        - key: flags.automated-conditions-5e.damage.bonus
+          type: ac5e
+          value: >-
+            bonus=999[none]; name=Deathblow; description=Executes Elite/Leader
+            Creatures with HP < 2x Your Marksman Level;
+            nonEffectActor.attributes.hp.value < (effectActor.level*2) &&
+            hasAttack && effectActor.level >= 15 &&
+            hasItem(nonEffectActor.tokenId, 'elite-creature') ||
+            nonEffectActor.attributes.hp.value < (effectActor.level*2) &&
+            hasAttack && effectActor.level >= 15 &&
+            hasItem(nonEffectActor.tokenId, 'leader-creature')
+          phase: initial
+          conditions: '{}'
+          replacement: ''
+          priority: null
+          _id: Xl0FV28MEMLUONY1
+        - key: flags.automated-conditions-5e.attack.modifier
+          type: ac5e
+          value: >-
+            modifier=min(@abilities.dex.mod+@prof); name=Nevermiss;
+            description=Min d20 Roll = Ability Modifier + Prof Bonus;
+            effectActor.level >= 18 && actionType.rwak
+          phase: initial
+          _id: 8eet1jr7cQKLsUfP
+          conditions: '{}'
+          replacement: ''
+          priority: null
       origin:
         item: Item.CDG10QNnyWf5iB0x
     disabled: false
     duration:
       value: null
       units: seconds
-      expiry: null
+      expiry: turnEnd
       expired: false
     description: ''
     tint: '#ffffff'
@@ -225,23 +278,143 @@ effects:
         macroRepeat: none
         specialDuration:
           - 1Attack:rwak
+        applicationMode: default
+        expiryMode: default
       core:
         overlay: false
     _stats:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       createdTime: 1791203553316
-      modifiedTime: 1791733085353
+      modifiedTime: 1796108397105
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
     start: null
     showIcon: 1
     folder: null
     _key: '!items.effects!CDG10QNnyWf5iB0x.KTZKfV25YX8LQe6w'
-sort: 200000
+  - name: Head Down (Half Cover)
+    img: modules/ak5e/icons/Skill-Spuria1.webp
+    system:
+      origin:
+        item: Compendium.ak5e.ak5e-classes-and-features.Item.CDG10QNnyWf5iB0x
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{"o":"NOR","v":[{"k":"statusesSet","o":"has","v":"coverHalf"}]}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: T9DZd4HoqoObBEO8
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: sourceStart
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses:
+      - coverHalf
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        enableCondition: ''
+        disableCondition: ''
+        stackable: noneName
+        applicationMode: default
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        selfTarget: false
+        selfTargetAlways: false
+        dontApply: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796107277778
+      modifiedTime: 1796107729056
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!CDG10QNnyWf5iB0x.T9DZd4HoqoObBEO8'
+  - name: Head Down (3/4 Cover)
+    img: modules/ak5e/icons/Skill-Spuria1.webp
+    system:
+      origin:
+        item: Compendium.ak5e.ak5e-classes-and-features.Item.CDG10QNnyWf5iB0x
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '[{"k":"statusesSet","o":"has","v":"coverHalf"}]'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: sourceStart
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses:
+      - coverThreeQuarters
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        enableCondition: ''
+        disableCondition: ''
+        stackable: noneName
+        applicationMode: default
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        selfTarget: false
+        selfTargetAlways: false
+        dontApply: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796107392752
+      modifiedTime: 1796107416567
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 5PZxm3MCrPlDn5uG
+    _key: '!items.effects!CDG10QNnyWf5iB0x.5PZxm3MCrPlDn5uG'
+sort: 0
 ownership:
   default: 0
 flags:
@@ -250,10 +423,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553316
-  modifiedTime: 1791733085353
+  modifiedTime: 1796107715835
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!CDG10QNnyWf5iB0x'

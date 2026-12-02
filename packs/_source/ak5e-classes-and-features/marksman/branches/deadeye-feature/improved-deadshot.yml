@@ -13,14 +13,17 @@ system:
   description:
     value: >-
       <p>You now additionally gain the following benefits while in Deadshot
-      State:</p><p><strong>Deathblow.</strong> If your Attack reduces a Creature
-      to fewer Hit Points than your Marksman Level, they are immediately reduced
-      to 0 Hit Points. For Elite and Leader Creatures, this threshold is twice
-      your Marksman Level instead.</p><p><strong>Piercing Shots.</strong>
-      Creatures do not receive the benefit of Half or Three-Quarters Cover
-      against your Attacks.</p><p><strong>Not Automated.</strong></p>
+      State:</p><ul><li><p><strong>Deathblow.</strong> If your Attack reduces a
+      Creature to fewer Hit Points than your Marksman Level, they are
+      immediately reduced to 0 Hit Points. For Elite and Leader Creatures, this
+      threshold is twice your Marksman Level
+      instead.</p></li><li><p><strong>Piercing Shots.</strong> Creatures do not
+      receive the benefit of Half or Three-Quarters Cover against your
+      Attacks.</p></li></ul><hr><p><strong>Semi-Automated: </strong>When you hit
+      a Creature with less HP than the threshold with a Deadshot Attack, they
+      will take 999 damage. The Cover Ignoring is not automated.</p>
     chat: ''
-  identifier: improved-deadshot-wip
+  identifier: improved-deadshot
   source:
     revision: 1
     rules: '2024'
@@ -45,10 +48,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553257
-  modifiedTime: 1791203553257
+  modifiedTime: 1796108280688
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!NWFUAeiHkW2pfJqn'

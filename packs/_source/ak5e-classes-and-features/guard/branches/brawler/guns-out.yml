@@ -59,9 +59,10 @@ system:
       Fist.</strong> The Damage of your Unarmed Strikes is increased to 1d4 +
       your Ability Modifier. This is increased to 1d6 at 7th Level, and 1d8 at
       14th Level.</p><hr></li></ul><p><strong>Semi-Automated: </strong>The AC
-      modification is automated, and you are granted an Unarmed Strike weapon
-      which properly scales and has the Finesse Property. Using Dexterity for
-      Athletics is not automated.</p>
+      modification is automated, but cannot currently account for you wearing
+      Light Armour and still gaining the bonus. Additionally, you are granted an
+      Unarmed Strike weapon which properly scales and has the Finesse Property.
+      Using Dexterity for Athletics is not automated.</p>
     chat: ''
   identifier: guns-out
   source:
@@ -83,23 +84,28 @@ system:
     value: class
     subtype: ''
 effects:
-  - name: AC Bonus
+  - name: Guns Out AC Calculation
     img: modules/ak5e/icons/Skill-Jackie1.webp
-    origin: null
+    origin: Compendium.ak5e.ak5e-classes-and-features.Item.ikm9DZq3hjop10eF
     type: base
     _id: dMSs3H3mkFkSIGlQ
     system:
       changes:
-        - key: flags.automated-conditions-5e.modifyAC
-          type: ac5e
-          value: >-
-            set=10 + ability.str.mod + ability.dex.mod;
-            !effectActor.hasMediumArmor && !effectActor.hasHeavyArmor
+        - key: system.attributes.ac.formulas
+          type: add
+          value:
+            o: NOT
+            v:
+              k: attributes.ac.equippedArmor.system.type.value
+              o: in
+              v:
+                - medium
+                - heavy
           phase: initial
-          priority: null
-          _id: bDyroSlcPgSYQfJz
+          _id: jGWLH9SvgAFyQBdi
           conditions: '{}'
           replacement: ''
+          priority: null
       origin:
         item: Compendium.ak5e.ak5e-classes-and-features.Item.ikm9DZq3hjop10eF
     disabled: false
@@ -132,11 +138,11 @@ effects:
       core:
         overlay: false
     _stats:
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       createdTime: 1791568679183
-      modifiedTime: 1791733087646
+      modifiedTime: 1796238393157
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
       compendiumSource: null
       duplicateSource: null
@@ -150,11 +156,11 @@ _stats:
   compendiumSource: Compendium.ak5e.ak5e-guard.Item.KlUyBoSlSKieg0Tc
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791568461070
-  modifiedTime: 1791733087646
+  modifiedTime: 1796238425756
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 ownership:
   default: 0

@@ -120,32 +120,32 @@ system:
         formula: max(0, @scale.skill-points.recovery - @item.uses.value)
     max: max(1,@scale.skill-points.maxsp)
   advancement:
-    - type: ScaleValue
+    MPsy1IiQHflo1umX:
+      type: ScaleValue
       _id: MPsy1IiQHflo1umX
       configuration:
         identifier: recovery
         type: number
         distance:
           units: ''
-        scale:
-          '0':
-            value: 1
+        scale: {}
       value: {}
-      title: SP recovery on Rest
       hint: ''
-    - type: ScaleValue
+      name: SP recovery on Rest
+      flags: {}
+    DtebK7YcnL2mCCCC:
+      type: ScaleValue
       _id: DtebK7YcnL2mCCCC
       configuration:
         identifier: maxsp
         type: number
         distance:
           units: ''
-        scale:
-          '0':
-            value: 1
+        scale: {}
       value: {}
-      title: Max SP
       hint: ''
+      name: Max SP
+      flags: {}
   description:
     value: >-
       <p><em>(Note: when added to a character sheet, remember to enable the
@@ -238,7 +238,7 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.0.6
   createdTime: 1766943177603
-  modifiedTime: 1793124514703
+  modifiedTime: 1796235590287
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 ownership:
   default: 0
