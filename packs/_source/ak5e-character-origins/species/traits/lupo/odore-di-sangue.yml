@@ -17,7 +17,7 @@ system:
       vicious.</p><p>Once per Turn, when you would make an Attack on which you
       have Advantage against a Creature with less than half of its maximum Hit
       Points remaining, you can cause that Attack to deal 1d8 additional Damage
-      (no Action required).</p><p><strong>Automated.</strong></p>
+      (no Action required).</p><hr><p><strong>Automated.</strong></p>
     chat: ''
   identifier: odore-di-sangue
   source:
@@ -41,75 +41,22 @@ system:
 effects:
   - name: Odore di Sangue
     img: icons/creatures/mammals/wolf-shadow-black.webp
-    origin: null
+    origin: Compendium.ak5e.ak5e-character-origins.Item.UesJRtzSK9QmpcvN
     _id: oCv9TTRKDepjAvhD
     type: base
     system:
       changes:
-        - key: flags.midi-qol.optional.odore.damage.mwak
-          value: 1d8
-          priority: 20
-          type: custom
+        - key: flags.automated-conditions-5e.damage.bonus
+          type: ac5e
+          value: >-
+            bonus=1d8; name=Odore di Sangue; optinId=odore-di-sangue-0;
+            description=+1d8 Damage; oncePerTurn; optin; hasAttack &&
+            hasAdvantage && nonEffectActor.attributes.hp.pct < 50
           phase: initial
-          _id: YDS950SFVPT6mN1z
+          _id: cXBZkkWUmt54eAlW
           conditions: '{}'
           replacement: ''
-        - key: flags.midi-qol.optional.odore.damage.msak
-          value: 1d8
-          priority: 20
-          type: custom
-          phase: initial
-          _id: lddj4mgFbL2UAeLD
-          conditions: '{}'
-          replacement: ''
-        - key: flags.midi-qol.optional.odore.damage.rwak
-          value: 1d8
-          priority: 20
-          type: custom
-          phase: initial
-          _id: OvgxY6hApE5hFxho
-          conditions: '{}'
-          replacement: ''
-        - key: flags.midi-qol.optional.odore.damage.rsak
-          value: 1d8
-          priority: 20
-          type: custom
-          phase: initial
-          _id: NOBc7KAIMZeBIiMz
-          conditions: '{}'
-          replacement: ''
-        - key: flags.midi-qol.optional.odore.count
-          value: each-turn
-          priority: 20
-          type: custom
-          phase: initial
-          _id: VvW4pf2k7mvxlIQx
-          conditions: '{}'
-          replacement: ''
-        - key: flags.midi-qol.optional.odore.criticalDamage
-          value: true
-          priority: 20
-          type: custom
-          phase: initial
-          _id: 9WmNU46JncMeaujR
-          conditions: '{}'
-          replacement: ''
-        - key: flags.midi-qol.optional.odore.activation
-          value: target.attributes.hp.pct < 50 && workflow.advantage
-          priority: 20
-          type: custom
-          phase: initial
-          _id: UpQTHxxeVGTYrl9G
-          conditions: '{}'
-          replacement: ''
-        - key: flags.midi-qol.optional.odore.label
-          value: Odore di Sangue - Bonus Damage
-          priority: 20
-          type: custom
-          phase: initial
-          _id: yGUL4GpoQwo9DUqj
-          conditions: '{}'
-          replacement: ''
+          priority: null
       origin:
         item: Compendium.ak5e.ak5e-character-origins.Item.UesJRtzSK9QmpcvN
     disabled: false
@@ -135,6 +82,7 @@ effects:
         durationExpression: ''
         macroRepeat: none
         specialDuration: []
+        expiryMode: default
       core:
         overlay: false
     _stats:
@@ -142,12 +90,12 @@ effects:
         Actor.j5qUpsgLWW6QtAFt.Item.165It27EOOLdhDv0.ActiveEffect.arib910mH1f5ykEQ
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
       createdTime: 1791733082223
-      modifiedTime: 1791733082223
+      modifiedTime: 1795810947255
     start:
       combat: null
       round: 107
@@ -170,10 +118,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.2.4
+  systemVersion: 6.0.6
   createdTime: 1768680313150
-  modifiedTime: 1791733082222
+  modifiedTime: 1795810945120
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!UesJRtzSK9QmpcvN'

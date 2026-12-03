@@ -7,13 +7,8 @@ system:
   activities: {}
   uses:
     spent: 0
-    recovery:
-      - period: sr
-        type: recoverAll
-      - period: initiative
-        type: formula
-        formula: '1'
-    max: '@prof'
+    recovery: []
+    max: ''
   advancement: {}
   description:
     value: >-
@@ -35,10 +30,10 @@ system:
       that succeed on this Saving Throw still have their Speed reduced by 10
       feet.</p></li><li><p><strong>Shoot to Kill:</strong> The Damage of this
       Option is increased to 1d8 per instance of Damage you have dealt to that
-      Creature since your last Turn.</p></li></ul><p><strong>Not
-      Automated.</strong></p>
+      Creature since your last Turn.</p></li></ul><hr><p><strong>Semi-Automated:
+      </strong>Your Versatile Approach Feature has new Activities.</p>
     chat: ''
-  identifier: always-another-option-wip
+  identifier: always-another-option
   source:
     revision: 1
     rules: '2024'
@@ -52,9 +47,9 @@ system:
   requirements: ''
   type:
     value: class
-    subtype: skillPoints
+    subtype: ''
 effects: []
-sort: 112500
+sort: 105469
 ownership:
   default: 0
 flags:
@@ -63,10 +58,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553254
-  modifiedTime: 1791203553254
+  modifiedTime: 1795809958339
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!1zqkOSnj10SFSusv'

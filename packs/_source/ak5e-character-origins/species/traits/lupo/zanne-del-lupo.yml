@@ -19,9 +19,7 @@ system:
       Incapacitated.</p><p>From 7th Level, all Attacks you make against a
       Creature are made at Advantage if that Creature is within the Reach of at
       least one of your allies, and that ally is not
-      Incapacitated.</p><p><strong>Automated: </strong>Your first Attack is
-      rolled twice, but this is not shown correctly in the chat. From 7th Level,
-      all your Attacks are rerolled.</p>
+      Incapacitated.</p><hr><p><strong>Automated.</strong></p>
     chat: ''
   identifier: feature
   source:
@@ -41,43 +39,31 @@ system:
 effects:
   - name: Zanne del Lupo
     img: icons/creatures/mammals/wolf-howl-moon-black.webp
-    origin: null
+    origin: Compendium.ak5e.ak5e-character-origins.Item.5eiEiDLgHBFt6dmZ
     _id: A554LnjXNIVu1aB8
     type: base
     system:
       changes:
-        - key: flags.midi-qol.optional.zanne.attack.all
-          value: replace 2d20kh
-          priority: 20
-          type: custom
+        - key: flags.automated-conditions-5e.attack.advantage
+          type: ac5e
+          value: >-
+            oncePerTurn; checkNearby(opponentId, 'different', 5,
+            {count:(distance <= 5 ? 2 : 1)}) && effectActor.level < 7
           phase: initial
-          _id: nJmlxlm2MbhGWHM5
+          _id: 5M12pUKH7zqFp8Un
           conditions: '{}'
           replacement: ''
-        - key: flags.midi-qol.optional.zanne.count
-          value: each-turn
-          priority: 20
-          type: custom
+          priority: null
+        - key: flags.automated-conditions-5e.attack.advantage
+          type: ac5e
+          value: >-
+            checkNearby(opponentId, 'different', 5, {count:(distance <= 5 ? 2 :
+            1)}) && effectActor.level >= 7
           phase: initial
-          _id: mJrzJRGV4Ee4KCnb
           conditions: '{}'
           replacement: ''
-        - key: flags.midi-qol.optional.zanne.force
-          value: true
-          priority: 20
-          type: custom
-          phase: initial
-          _id: I9o2nSTKePnMK7bU
-          conditions: '{}'
-          replacement: ''
-        - key: flags.midi-qol.optional.zanne.activation
-          value: findNearbyCount(-1, targetUuid, 5) >= 1
-          priority: 20
-          type: custom
-          phase: initial
-          _id: Ud5EAq0HZla1Sopj
-          conditions: '{}'
-          replacement: ''
+          _id: bVKTCToyZoUCq9Wm
+          priority: null
       origin:
         item: Compendium.ak5e.ak5e-character-origins.Item.5eiEiDLgHBFt6dmZ
     disabled: false
@@ -103,6 +89,7 @@ effects:
         durationExpression: ''
         macroRepeat: none
         specialDuration: []
+        expiryMode: default
       core:
         overlay: false
     _stats:
@@ -110,12 +97,12 @@ effects:
         Actor.j5qUpsgLWW6QtAFt.Item.WaCm1rpdVNHQDkUe.ActiveEffect.U3BSULyi6f3PQgjc
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
       createdTime: 1791733080891
-      modifiedTime: 1791733080891
+      modifiedTime: 1795811177725
     start:
       combat: null
       round: 110
@@ -225,10 +212,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.2.4
+  systemVersion: 6.0.6
   createdTime: 1768680313150
-  modifiedTime: 1791733080891
+  modifiedTime: 1795811190458
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!5eiEiDLgHBFt6dmZ'

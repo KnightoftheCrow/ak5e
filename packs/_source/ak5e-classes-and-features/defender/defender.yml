@@ -156,19 +156,26 @@ system:
       type: ItemChoice
       _id: MsuAVarUhlFPxHf1
       configuration:
-        allowDrops: true
+        allowDrops: false
         choices:
           '1':
             count: 1
             replacement: false
         pool:
-          - uuid: Compendium.ak5e.ak5e-items.Item.ajnr0G1r5uS2J8BP
-          - uuid: Compendium.ak5e.ak5e-items.Item.DSudvLQbkLWPs6g8
-          - uuid: Compendium.ak5e.ak5e-items.Item.iGFDmAEKvPmXAmkp
-          - uuid: Compendium.ak5e.ak5e-items.Item.fPUfPJOelKu6a97f
-          - uuid: Compendium.ak5e.ak5e-items.Item.RVaNysRBX2kS1VKR
-          - uuid: Compendium.ak5e.ak5e-items.Item.a0RPD5m4b1rj0cQT
-          - uuid: Compendium.ak5e.ak5e-items.Item.XAvfUySa6K27SHTU
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.DSudvLQbkLWPs6g8
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.fPUfPJOelKu6a97f
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.RVaNysRBX2kS1VKR
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.iGFDmAEKvPmXAmkp
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.a0RPD5m4b1rj0cQT
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.XAvfUySa6K27SHTU
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.ajnr0G1r5uS2J8BP
         restriction:
           list: []
         spell: null
@@ -179,23 +186,35 @@ system:
         replaced: {}
       hint: ''
       title: Light Melee
+      name: Choose 1x Light Melee or 1x Light Shield
+      classRestriction: primary
     0UrHDjy8znsHiOtm:
       type: ItemChoice
       title: Heavy Melee
       _id: 0UrHDjy8znsHiOtm
       configuration:
-        allowDrops: true
+        allowDrops: false
         choices:
           '1':
             count: 1
             replacement: false
         pool:
-          - uuid: Compendium.ak5e.ak5e-items.Item.ajnr0G1r5uS2J8BP
-          - uuid: Compendium.ak5e.ak5e-items.Item.DSudvLQbkLWPs6g8
-          - uuid: Compendium.ak5e.ak5e-items.Item.fPUfPJOelKu6a97f
-          - uuid: Compendium.ak5e.ak5e-items.Item.RVaNysRBX2kS1VKR
-          - uuid: Compendium.ak5e.ak5e-items.Item.a0RPD5m4b1rj0cQT
-          - uuid: Compendium.ak5e.ak5e-items.Item.XAvfUySa6K27SHTU
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.DSudvLQbkLWPs6g8
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.bJUFFpHXtrz7hE7v
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.fPUfPJOelKu6a97f
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.RVaNysRBX2kS1VKR
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.iGFDmAEKvPmXAmkp
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.a0RPD5m4b1rj0cQT
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.XAvfUySa6K27SHTU
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.ajnr0G1r5uS2J8BP
         restriction:
           list: []
         spell: null
@@ -205,12 +224,14 @@ system:
         added: {}
         replaced: {}
       hint: ''
+      name: Choose 1x Heavy Melee or 1x Light Shield or 1x Heavy Shield
+      classRestriction: primary
     OehrWX8yJ5xYbSrT:
       type: ItemChoice
       title: Armour
       _id: OehrWX8yJ5xYbSrT
       configuration:
-        allowDrops: true
+        allowDrops: false
         choices:
           '1':
             count: 1
@@ -227,6 +248,8 @@ system:
         added: {}
         replaced: {}
       hint: ''
+      name: Choose 1x Armour
+      classRestriction: primary
     e12fjsdAVQV79Z4U:
       type: ItemChoice
       _id: e12fjsdAVQV79Z4U
@@ -273,8 +296,10 @@ system:
         added: {}
         replaced: {}
       title: Tool Kit
-      hint: <p>Select Tool Kit you're profience with.</p>
+      hint: <p>Choose a Toolkit you are Proficient with.</p>
       flags: {}
+      name: Choose 1x Tool Kit
+      classRestriction: primary
     CBzED7K7meWGZnTM:
       type: ItemGrant
       title: Defender Features
@@ -573,7 +598,7 @@ system:
       title: Advanced Talent
       _id: Mpr54JfCN6Aq1B5v
       configuration:
-        allowDrops: false
+        allowDrops: true
         choices:
           '9':
             count: 1
@@ -627,9 +652,9 @@ system:
           - sort: 0
             uuid: Compendium.ak5e.ak5e-talents.Item.hpXnfXQZw0Ryy7Ad
           - sort: 0
-            uuid: Compendium.ak5e.ak5e-talents.Item.ggrnU4X0gWREkCIu
+            uuid: Compendium.ak5e.ak5e-talents.Item.EXh0qpLgjjHtGidf
           - sort: 0
-            uuid: Compendium.ak5e.ak5e-talents.Item.3GWKdgu5aUAcm3v8
+            uuid: Compendium.ak5e.ak5e-talents.Item.ggrnU4X0gWREkCIu
           - sort: 0
             uuid: Compendium.ak5e.ak5e-talents.Item.naAMeURtaK2pfSA5
           - sort: 0
@@ -664,8 +689,8 @@ system:
             uuid: Compendium.ak5e.ak5e-talents.Item.scezDXtFUO0OLg1B
           - sort: 0
             uuid: Compendium.ak5e.ak5e-talents.Item.6xLwQ66HA950C2ch
-          - uuid: Compendium.ak5e.ak5e-talents.Item.nsyjxRA9QqHn2DQ0
-            sort: 0
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-talents.Item.nsyjxRA9QqHn2DQ0
         restriction:
           list: []
           type: class
@@ -964,11 +989,12 @@ system:
     spent: 0
   levels: 1
   primaryAbility:
-    value: []
+    value:
+      - con
     all: true
   properties: []
   spellcasting:
-    progression: half
+    progression: none
     preparation:
       formula: ''
     ability: ''
@@ -986,7 +1012,7 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.0.6
   createdTime: 1791203553236
-  modifiedTime: 1794781129340
+  modifiedTime: 1795721907380
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 ownership:
   default: 0

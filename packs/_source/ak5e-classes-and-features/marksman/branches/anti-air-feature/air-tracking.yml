@@ -147,18 +147,17 @@ system:
   description:
     value: >-
       <p>You are already well versed in tracking fast moving aerial targets. You
-      gain the following benefits:</p><p><strong>Pigeon Shooting:</strong> Your
-      Ranged Attacks against Creatures that are not in contact with the ground,
-      or moved 60 or more feet during their last Turn, are made at
-      Advantage.</p><p><strong>Shifting Focus:</strong> If your Target is
-      reduced to 0 Hit Points, you can use a Bonus Action during your Turn to
-      choose a new hostile Creature to be your Target for the remainder of the
-      duration.</p><p><strong>Partially Automated: </strong>Pigeon Shooting
-      can't account creature what not contact with ground;<strong> </strong>Use
-      this feat to apply Target on a new Creature, but with full time of Target
-      duration.</p>
+      gain the following benefits:</p><ul><li><p><strong>Pigeon
+      Shooting:</strong> Your Ranged Attacks against Creatures that are not in
+      contact with the ground, or moved 60 or more feet during their last Turn,
+      are made at Advantage.</p></li><li><p><strong>Shifting Focus:</strong> If
+      your Target is reduced to 0 Hit Points, you can use a Bonus Action during
+      your Turn to choose a new hostile Creature to be your Target for the
+      remainder of the duration.</p></li></ul><hr><p><strong>Automated:
+      </strong>However, Shifting Focus does not account for the reduced
+      Duration.</p>
     chat: ''
-  identifier: air-tracking-wip
+  identifier: air-tracking
   source:
     revision: 1
     rules: '2024'
@@ -172,7 +171,7 @@ system:
   requirements: ''
   type:
     value: class
-    subtype: skillPoints
+    subtype: ''
 effects:
   - name: Pigeon Shooting
     img: modules/ak5e/icons/Skill-Shining1.webp
@@ -182,9 +181,11 @@ effects:
     system:
       changes:
         - key: flags.automated-conditions-5e.attack.advantage
-          value: hasAttack && actionType.rwak && (opponentActor.movementTurn >= 60)
+          value: >-
+            actionType.rwak && (opponentActor.movementTurn >= 60) ||
+            actionType.rwak && opponentActor.tokenElevation >= 1
           priority: 20
-          type: override
+          type: ac5e
           phase: initial
           _id: Lj7ktY72GQADyYKb
           conditions: '{}'
@@ -220,11 +221,11 @@ effects:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       createdTime: 1791203553350
-      modifiedTime: 1791733086327
+      modifiedTime: 1795804698769
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
     start: null
     showIcon: 1
@@ -359,10 +360,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553350
-  modifiedTime: 1791733086327
+  modifiedTime: 1795804746306
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!R582ILYssQOBgweH'

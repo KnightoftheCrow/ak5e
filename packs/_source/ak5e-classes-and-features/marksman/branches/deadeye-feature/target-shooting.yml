@@ -1,5 +1,5 @@
 folder: mhhCPYRgjBzheVER
-name: Kingslayer
+name: Target Shooting
 type: feat
 _id: bnjx284W0wwCkHjz
 img: modules/ak5e/icons/Skill-Varkaris1.webp
@@ -11,7 +11,7 @@ system:
       _id: Vp1xdq8jQhwNqLfE
       sort: 0
       activation:
-        type: special
+        type: shortRest
         override: false
         condition: ''
       consumption:
@@ -25,9 +25,13 @@ system:
         units: inst
         concentration: false
         override: false
+        expiry: shortRest
       effects:
         - _id: pWUqVplDYj2UW5Ft
-          level: {}
+          uuid: null
+          level:
+            min: null
+            max: null
       flags: {}
       range:
         units: any
@@ -141,20 +145,18 @@ system:
   description:
     value: >-
       <p>To you, the emphasis in “High Value Target” is the word “Target.” You
-      gain the following benefits:</p><p><strong>Lethal. </strong>Your Attacks
-      against your Target have +1 Critical Range. If that Creature is also an
-      Elite or Leader, your Critical Range is increased by a further
-      +1.</p><p><strong>Target of Opportunity. </strong>As a Short Rest Action,
-      you can nominate a Creature, either by name or by stating at least two
-      distinguishing features of that Creature. If you do so, that Creature is
-      considered to be your Target until you next complete a Short or Long Rest.
-      Marking a Creature as your Target in this way does not prevent you from
-      marking a different Creature as your
-      Target.</p><p></p><p><strong>Partially Automated: </strong>When you
-      encounter your target of Opportunity, use the Activity on this Feature to
-      Apply your Target to them. All other aspects are automated.</p>
+      gain the following benefits:</p><ul><li><p><strong>Lethal.</strong> Your
+      Attacks against your Target have +1 Critical Range. If that Creature is
+      also an Elite or Leader, your Critical Range is increased by a further
+      +1.</p></li><li><p><strong>Target of Opportunity.</strong> As a Short Rest
+      Action, you can nominate a Creature, either by name or by stating at least
+      two distinguishing features of that Creature. If you do so, that Creature
+      is considered to be your Target until you next complete a Short or Long
+      Rest. Marking a Creature as your Target in this way does not prevent you
+      from marking a different Creature as your
+      Target.</p></li></ul><hr><p><strong>Automated.</strong></p>
     chat: ''
-  identifier: kingslayer-win
+  identifier: target-shooting
   source:
     revision: 1
     rules: '2024'
@@ -168,7 +170,7 @@ system:
   requirements: ''
   type:
     value: class
-    subtype: skillPoints
+    subtype: ''
 effects:
   - name: Kingslayer
     img: modules/ak5e/icons/Skill-Varkaris1.webp
@@ -179,21 +181,24 @@ effects:
       changes:
         - key: flags.automated-conditions-5e.attack.criticalThreshold
           value: >-
-            threshold=-1; opponentActor.effects.some(effect => effect.name ===
-            'Target')
+            threshold=-1; name=Lethal; description=+1 Crit Range against Target;
+            opponentActor.effects.some(effect => effect.name === 'Target')
           priority: 20
-          type: custom
+          type: ac5e
           phase: initial
           _id: gtwjP8NiZTdql6hM
           conditions: '{}'
           replacement: ''
         - key: flags.automated-conditions-5e.attack.criticalThreshold
           value: >-
-            threshold=-1; opponentActor.effects.some(effect => effect.name ===
-            'Target'); ['elite', 'leader'].some(type =>
-            opponentActor.creatureType.includes(type));
+            threshold=-1; name=Lethal; description=+1 Crit Range against
+            Elite/Leader Target; hasAttack && opponentActor.effects.some(effect
+            => effect.name === 'Target') && hasItem(nonEffectActor.tokenId,
+            'elite-creature') || hasAttack && opponentActor.effects.some(effect
+            => effect.name === 'Target') && hasItem(nonEffectActor.tokenId,
+            'leader-creature')
           priority: 20
-          type: custom
+          type: ac5e
           phase: initial
           _id: 7ExoEOLmJOwxDoWT
           conditions: '{}'
@@ -229,11 +234,11 @@ effects:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       createdTime: 1791203553343
-      modifiedTime: 1791733087127
+      modifiedTime: 1796106952852
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
     start: null
     showIcon: 1
@@ -248,9 +253,11 @@ effects:
     system:
       changes:
         - key: flags.automated-conditions-5e.grants.attack.bonus
-          value: bonus=1; hasAttack && effectOriginTokenId === tokenId;
+          value: >-
+            bonus=@scale.target-lock.bonus; hasAttack && effectOriginTokenId ===
+            tokenId
           priority: 20
-          type: override
+          type: ac5e
           phase: initial
           _id: bekpGPj0p5X9hf1c
           conditions: '{}'
@@ -261,7 +268,7 @@ effects:
     duration:
       value: null
       units: seconds
-      expiry: null
+      expiry: shortRest
       expired: false
     description: ''
     tint: '#ffffff'
@@ -285,23 +292,25 @@ effects:
         specialDuration:
           - shortRest
           - longRest
+        applicationMode: default
+        expiryMode: default
       core:
         overlay: false
     _stats:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       createdTime: 1791203553343
-      modifiedTime: 1791733087127
+      modifiedTime: 1796107030984
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
     start: null
     showIcon: 1
     folder: null
     _key: '!items.effects!bnjx284W0wwCkHjz.pWUqVplDYj2UW5Ft'
-sort: 112500
+sort: 50000
 ownership:
   default: 0
 flags:
@@ -310,10 +319,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553342
-  modifiedTime: 1791733087127
+  modifiedTime: 1796107045955
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!bnjx284W0wwCkHjz'

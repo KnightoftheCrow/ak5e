@@ -1,0 +1,127 @@
+folder: mQ7J5doN5qC9pvT1
+name: Large Target
+type: feat
+_id: pycRbSf4B2JDBH5v
+img: modules/ak5e/icons/Skill-Varkaris1.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <p>Your preferred prey are the hulking brutes that love to throw their
+      weight around. You gain the following
+      benefits:</p><ul><li><p><strong>Between the Scales.</strong> If your
+      Target is a Large or larger Creature, you have Advantage on Weapon Attacks
+      against them.</p></li><li><p><strong>Hide Piercer.</strong> Your Weapon
+      Attacks against Creatures that are Large or larger deal an additional die
+      of Damage.</p></li></ul><p><strong>Not Automated.</strong></p>
+    chat: ''
+  identifier: large-target
+  source:
+    revision: 1
+    rules: '2024'
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+  properties: []
+  requirements: ''
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: Large Target
+    img: modules/ak5e/icons/Skill-Varkaris1.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-classes-and-features.Item.pycRbSf4B2JDBH5v
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: flags.automated-conditions-5e.damage.extraDice
+          type: ac5e
+          value: >-
+            bonus=1; name=Hide Piercer; description=+1 Die of Damage against
+            Large+ Creatures; nonEffectActor.tokenSize >= 4
+          phase: initial
+          _id: pHBCDLf5vnTUYmMP
+          conditions: '{}'
+          replacement: ''
+          priority: null
+        - key: flags.automated-conditions-5e.attack.advantage
+          type: ac5e
+          value: >-
+            name=Between the Scales; description=Advantage if Target is Large+;
+            nonEffectActor.effects.some(e => e.name === "Target")
+          phase: initial
+          _id: LdLGoJLhrLh2rex5
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: vNPhcxvyZxPZ6y1l
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-classes-and-features.Item.pycRbSf4B2JDBH5v
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: ''
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1795978123123
+      modifiedTime: 1795978308364
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!pycRbSf4B2JDBH5v.vNPhcxvyZxPZ6y1l'
+sort: 106250
+ownership:
+  default: 0
+flags:
+  dnd5e: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.369'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1791203553256
+  modifiedTime: 1795978115633
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
+_key: '!items!pycRbSf4B2JDBH5v'

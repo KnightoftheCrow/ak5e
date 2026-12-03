@@ -2,7 +2,7 @@ folder: sFhUUBrNUgchnK7r
 name: Explosive Dawn
 type: feat
 _id: dSDlRdBJIaD50qMV
-img: modules/ak5e/icons/Skill-Ling1.webp
+img: modules/ak5e/icons/skill_icon_skchr_amgoat_3.png
 system:
   activities: {}
   uses:
@@ -13,15 +13,15 @@ system:
   description:
     value: >-
       <p>You are the single most dangerous signal on the battlefield- bar none.
-      You gain the following benefits:</p><p><strong>God of
+      You gain the following benefits:</p><ul><li><p><strong>God of
       Destruction.</strong> Grenade Launchers and Rocket Launchers are no longer
       considered to have the Loading Property when wielded by
-      you.</p><p><strong>Last Maniac Standing.</strong> You are Resistant to
-      Thunder Damage, and Immune to Thunder Damage that is dealt by
-      you.</p><p><strong>Partialy Automated:</strong> Grants only Resistence to
-      Thunder Damage.</p>
+      you.</p></li><li><p><strong>Last Maniac Standing.</strong> You are
+      Resistant to Thunder Damage, and Immune to Thunder Damage that is dealt by
+      you.</p></li></ul><hr><p><strong>Semi- Automated:</strong> Only grants
+      Resistance to Thunder Damage.</p>
     chat: ''
-  identifier: explosive-dawn-wip
+  identifier: explosive-dawn
   source:
     revision: 1
     rules: '2024'
@@ -35,11 +35,11 @@ system:
   requirements: ''
   type:
     value: class
-    subtype: skillPoints
+    subtype: ''
 effects:
-  - name: Explosive Dawn
-    img: modules/ak5e/icons/Skill-Ling1.webp
-    origin: null
+  - name: Thunder Resistance
+    img: modules/ak5e/icons/skill_icon_skchr_amgoat_3.png
+    origin: Compendium.ak5e.ak5e-classes-and-features.Item.dSDlRdBJIaD50qMV
     _id: W4HIwrch8ypvqtgd
     type: base
     system:
@@ -77,23 +77,24 @@ effects:
         durationExpression: ''
         macroRepeat: none
         specialDuration: []
+        expiryMode: default
       core:
         overlay: false
     _stats:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       createdTime: 1791203553315
-      modifiedTime: 1791733087220
+      modifiedTime: 1795902378757
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
     start: null
     showIcon: 1
     folder: null
     _key: '!items.effects!dSDlRdBJIaD50qMV.W4HIwrch8ypvqtgd'
-sort: 125000
+sort: 237500
 ownership:
   default: 0
 flags:
@@ -102,10 +103,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553315
-  modifiedTime: 1791733087220
+  modifiedTime: 1795902361021
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!dSDlRdBJIaD50qMV'
