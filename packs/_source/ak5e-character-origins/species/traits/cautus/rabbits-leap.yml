@@ -16,8 +16,9 @@ system:
       empowered their bodies for speed have had other effects; tightly-banded,
       densely-packed leg musculature ensures a better performance to mass ratio
       than most others are capable of.</p><p>Your Jump Height, both for Long
-      Jumps and High Jumps, is doubled.</p><p><strong>No Automation
-      required.</strong></p>
+      Jumps and High Jumps, is doubled.</p><hr><p><strong>No Automation
+      required: </strong>This Feature will also increase your Speed if you chose
+      to be Small Sized; the effect is disabled otherwise.</p>
     chat: ''
   identifier: Rabbits-Leap
   source:
@@ -39,7 +40,68 @@ system:
   type:
     value: race
     subtype: ''
-effects: []
+effects:
+  - name: Small Stature Speed Increase
+    img: icons/creatures/mammals/rabbit-movement-glowing-green.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.ncEQ4mpMenur6gzO
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.movement.speeds.walk
+          type: add
+          value: 5
+          phase: initial
+          _id: UhdSmiplC8TsHmwO
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '[{"k":"traits.size","o":"exact","v":"sm"}]'
+      rider:
+        statuses: []
+    type: base
+    _id: DTnnJbroTTEYV8UT
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.ncEQ4mpMenur6gzO
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: ''
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796488702171
+      modifiedTime: 1796488727476
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!ncEQ4mpMenur6gzO.DTnnJbroTTEYV8UT'
 sort: 0
 ownership:
   default: 0
@@ -52,10 +114,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '13.348'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.2.4
+  systemVersion: 6.0.6
   createdTime: 1768680297411
-  modifiedTime: 1768680297411
-  lastModifiedBy: 9KtVYqHDTWORuJDZ
+  modifiedTime: 1796488778906
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!ncEQ4mpMenur6gzO'

@@ -13,12 +13,15 @@ system:
       _id: C3vfmAcPS8jfiQtV
       configuration:
         items:
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplBeaconofHo
-            optional: false
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplMassHealin
-            optional: false
-          - uuid: Compendium.ak5e.ak5e-arts.Item.zhosE2rOMnoBnaoD
-            optional: false
+          - optional: false
+            sort: 100000
+            uuid: Compendium.dnd5e.spells24.Item.phbsplBeaconofHo
+          - optional: false
+            sort: 300000
+            uuid: Compendium.dnd5e.spells24.Item.phbsplMassHealin
+          - optional: false
+            sort: 0
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAuraofVita
         optional: false
         spell:
           ability: []
@@ -30,7 +33,7 @@ system:
           prepared: 2
       flags: {}
       value: {}
-      level: 3
+      level: 5
       hint: ''
       title: ''
     XPM4LpqIzPVEqjYF:
@@ -60,16 +63,24 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.ak5e.ak5e-arts.Item.B13BiCPrOXQho7go
-            optional: false
-          - uuid: Compendium.dnd5e.spells.Item.F0GsG0SJzsIOacwV
-            optional: false
-          - uuid: Compendium.dnd5e.spells.Item.MOEmz9N0j0QPkKEE
-            optional: false
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplProtection
-            optional: false
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplWardingBon
-            optional: false
+          - optional: false
+            sort: 100000
+            uuid: Compendium.ak5e.ak5e-arts.Item.B13BiCPrOXQho7go
+          - optional: false
+            sort: 200000
+            uuid: Compendium.dnd5e.spells.Item.F0GsG0SJzsIOacwV
+          - optional: false
+            sort: 400000
+            uuid: Compendium.dnd5e.spells.Item.MOEmz9N0j0QPkKEE
+          - optional: false
+            sort: 500000
+            uuid: Compendium.dnd5e.spells24.Item.phbsplProtection
+          - optional: false
+            sort: 600000
+            uuid: Compendium.dnd5e.spells24.Item.phbsplWardingBon
+          - optional: false
+            sort: 0
+            uuid: Compendium.dnd5e.spells.Item.Opwh2PdX4runSBlm
         optional: false
         spell:
           ability: []
@@ -81,7 +92,7 @@ system:
           prepared: 2
       flags: {}
       value: {}
-      level: 2
+      level: 3
       hint: ''
       title: ''
       _id: uF8jNcY6fjUmcxQh
@@ -89,54 +100,12 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplMassCureWo
+          - optional: false
+            sort: 0
+            uuid: Compendium.dnd5e.spells.Item.Pyzmm8R7rVsNAPsd
+          - uuid: Compendium.dnd5e.spells.Item.WzvJ7G3cqvIubsLk
             optional: false
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplGreaterRes
-            optional: false
-        optional: false
-        spell:
-          ability: []
-          method: spell
-          uses:
-            max: ''
-            per: ''
-            requireSlot: false
-          prepared: 2
-      flags: {}
-      value: {}
-      level: 5
-      hint: ''
-      title: ''
-      _id: iclhkvT20Zhtl0jw
-    0KO2PlmzttMGpVQ5:
-      type: ItemGrant
-      configuration:
-        items:
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplHeal000000
-            optional: false
-          - uuid: Compendium.ak5e.ak5e-arts.Item.zMpwaCmNuoOjPkcz
-            optional: false
-        optional: false
-        spell:
-          ability: []
-          method: spell
-          uses:
-            max: ''
-            per: ''
-            requireSlot: false
-          prepared: 2
-      flags: {}
-      value: {}
-      level: 6
-      hint: ''
-      title: ''
-      _id: 0KO2PlmzttMGpVQ5
-    xmx1eJcuZgWq8soE:
-      type: ItemGrant
-      configuration:
-        items:
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplMassHeal00
-            optional: false
+            sort: 0
         optional: false
         spell:
           ability: []
@@ -151,13 +120,14 @@ system:
       level: 9
       hint: ''
       title: ''
-      _id: xmx1eJcuZgWq8soE
-    TVKECFBCka4Jmhfh:
+      _id: iclhkvT20Zhtl0jw
+    0KO2PlmzttMGpVQ5:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.spells24.Item.phbsplDeathWard0
-            optional: false
+          - optional: false
+            sort: 0
+            uuid: Compendium.dnd5e.spells24.Item.phbsplHeal000000
         optional: false
         spell:
           ability: []
@@ -169,7 +139,51 @@ system:
           prepared: 2
       flags: {}
       value: {}
-      level: 4
+      level: 11
+      hint: ''
+      title: ''
+      _id: 0KO2PlmzttMGpVQ5
+    xmx1eJcuZgWq8soE:
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.spells.Item.Y6oItIuhOJZ0i0FC
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      flags: {}
+      value: {}
+      level: 17
+      hint: ''
+      title: ''
+      _id: xmx1eJcuZgWq8soE
+    TVKECFBCka4Jmhfh:
+      type: ItemGrant
+      configuration:
+        items:
+          - optional: false
+            sort: 0
+            uuid: Compendium.dnd5e.spells.Item.VtCXMdyM6mAdIJZb
+        optional: false
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      flags: {}
+      value: {}
+      level: 7
       hint: ''
       title: ''
       _id: TVKECFBCka4Jmhfh
@@ -177,8 +191,12 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.ak5e.ak5e-arts.Item.GU9ds85obdqS09Og
+          - optional: false
+            sort: 0
+            uuid: Compendium.ak5e.ak5e-arts.Item.GU9ds85obdqS09Og
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTolltheDea
             optional: false
+            sort: 0
         optional: false
         spell:
           ability: []
@@ -194,6 +212,52 @@ system:
       hint: ''
       title: ''
       _id: p5p6SNBhQoSvHkcs
+    LppHqYGI2XaZoqD0:
+      name: ''
+      type: ItemGrant
+      _id: LppHqYGI2XaZoqD0
+      configuration:
+        items:
+          - uuid: Compendium.ak5e.ak5e-arts.Item.ZYtBXuUiItHoJVy4
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      flags: {}
+      value: {}
+      level: 13
+      hint: ''
+    z1uqlW38GeMfL3GS:
+      name: ''
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.ak5e.ak5e-arts.Item.fqMcjrj4L7ZZI0Vh
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      flags: {}
+      value: {}
+      level: 15
+      hint: ''
+      _id: z1uqlW38GeMfL3GS
   description:
     value: >-
       <p>Healing Arts differ from typical Arts in that their method of
@@ -217,41 +281,28 @@ system:
       to Everything.)</p><table><thead><tr><td><p
       style="text-align:center"><strong>Arts Level</strong></p></td><td><p
       style="text-align:center"><strong>Arts</strong></p></td></tr></thead><tbody><tr><td><p>Cantrip</p></td><td><p>Abjure,
-      <strong>Toll the
-      Dead</strong></p></td></tr><tr><td><p>1st</p></td><td><p><span
+      <span style="text-decoration:underline"><span
+      style="text-decoration:underline">Toll the
+      Dead</span></span></p></td></tr><tr><td><p>1st</p></td><td><p><span
       style="text-decoration:underline"><span
       style="text-decoration:underline">Cure Wounds</span></span>, <span
       style="text-decoration:underline"><span
       style="text-decoration:underline">Healing
-      Word</span></span></p></td></tr><tr><td><p>2nd</p></td><td><p><span
+      Word</span></span></p></td></tr><tr><td><p>2nd</p></td><td><p>Aid,
+      Bolster, Lesser Restoration*, Prayer of Healing, Protection from Poison,
+      Warding Bond</p></td></tr><tr><td><p>3rd</p></td><td><p><span
       style="text-decoration:underline"><span
-      style="text-decoration:underline">Aid</span></span>, Bolster, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Lesser Restoration</span></span>*, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Prayer of Healing</span></span>, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Protection from Poison</span></span>,
-      <span style="text-decoration:underline"><span
-      style="text-decoration:underline">Warding
-      Bond</span></span></p></td></tr><tr><td><p>3rd</p></td><td><p><span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Aura of Vitality</span></span>, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Beacon of Hope</span></span>, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Mass Healing
-      Word</span></span></p></td></tr><tr><td><p>4th</p></td><td><p><span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Death
-      Ward</span></span></p></td></tr><tr><td><p><strong>5th</strong></p></td><td><p><span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Greater Restoration</span></span>*, Mass
-      Cure Wounds</p></td></tr><tr><td><p>6th</p></td><td><p><span
+      style="text-decoration:underline">Aura of Vitality</span></span>, Beacon
+      of Hope, Mass Healing
+      Word</p></td></tr><tr><td><p>4th</p></td><td><p>Death
+      Ward</p></td></tr><tr><td><p><strong>5th</strong></p></td><td><p>Greater
+      Restoration*, Mass Cure
+      Wounds</p></td></tr><tr><td><p>6th</p></td><td><p><span
       style="text-decoration:underline"><span
       style="text-decoration:underline">Heal</span></span>*, <strong>Fizban's
-      Platinum
-      Shield</strong></p></td></tr><tr><td><p>7th</p></td><td><p>-</p></td></tr><tr><td><p>8th</p></td><td><p>-</p></td></tr><tr><td><p>9th</p></td><td><p><span
+      Platinum Shield</strong></p></td></tr><tr><td><p>7th</p></td><td><p>Rapid
+      Rejuvenation</p></td></tr><tr><td><p>8th</p></td><td><p>Saviour's
+      Light</p></td></tr><tr><td><p>9th</p></td><td><p><span
       style="text-decoration:underline"><span
       style="text-decoration:underline">Mass
       Heal</span></span>*</p></td></tr></tbody></table>
@@ -286,7 +337,7 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.0.6
   createdTime: 1783356305021
-  modifiedTime: 1794852857507
+  modifiedTime: 1796488513408
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 ownership:
   default: 0

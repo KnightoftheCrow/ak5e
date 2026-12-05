@@ -1,0 +1,735 @@
+folder: ciZcidPgpiHgqL5p
+name: Live By The Sword
+type: feat
+_id: z6GgzCCHqYNZWO5T
+img: icons/environment/wilderness/altar-hidden.webp
+system:
+  activities:
+    0dbg71ywFbsrRCyY:
+      type: utility
+      name: Gain Battlerage
+      _id: 0dbg71ywFbsrRCyY
+      img: ''
+      sort: 0
+      activation:
+        type: special
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '-1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      useConditionText: ''
+      useConditionReason: ''
+      effectConditionText: ''
+      otherActivityId: none
+      macroData:
+        name: ''
+        command: ''
+      ignoreTraits:
+        idi: false
+        idr: false
+        idv: false
+        ida: false
+        idm: false
+      midiProperties:
+        ignoreTraits: []
+        triggeredActivityId: none
+        triggeredActivityConditionText: ''
+        triggeredActivityTargets: targets
+        triggeredActivityRollAs: self
+        triggeredActivityConsume: true
+        triggeredActivityConfigure: true
+        autoConsume: true
+        forceConsumeDialog: default
+        forceRollDialog: default
+        forceDamageDialog: default
+        confirmTargets: default
+        autoTargetType: any
+        autoTargetAction: default
+        automationOnly: false
+        otherActivityCompatible: true
+        otherActivityAsParentType: true
+        identifier: ''
+        displayActivityName: false
+        rollMode: default
+        chooseEffects: false
+        toggleEffect: false
+        ignoreFullCover: false
+        targetMustBeSeen: false
+        removeChatButtons: default
+        magicEffect: false
+        magicDamage: false
+        noConcentrationCheck: false
+        skipConcentrationCheck: false
+        autoCEEffects: default
+      isOverTimeFlag: false
+      overTimeProperties:
+        saveRemoves: true
+        rollAs: target
+        preRemoveConditionText: ''
+        postRemoveConditionText: ''
+      regionBehavior:
+        enabled: false
+        dispositionFilter: -1
+        excludeSource: true
+        oncePerTurn: true
+        wallRestriction: none
+        regionVisibility: 2
+        attachToken: default
+        moveDistance: 0
+        moveDirection: away
+        moveTiming: start
+        templateOrigin: default
+        rules: []
+      regionLight:
+        enabled: false
+        dim: 0
+        bright: 0
+        color: null
+        alpha: 0.5
+        luminosity: 0.5
+        animationType: ''
+        animationSpeed: 5
+        animationIntensity: 5
+      otherActivityAsParentType: true
+    VX4isiLH6V1iUa5Q:
+      type: utility
+      name: Lose Battlerage
+      img: ''
+      sort: 100000
+      activation:
+        type: turnEnd
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        formula: ''
+        name: ''
+      useConditionText: ''
+      useConditionReason: ''
+      effectConditionText: ''
+      otherActivityId: none
+      macroData:
+        name: ''
+        command: ''
+      ignoreTraits:
+        idi: false
+        idr: false
+        idv: false
+        ida: false
+        idm: false
+      midiProperties:
+        ignoreTraits: []
+        triggeredActivityId: none
+        triggeredActivityConditionText: ''
+        triggeredActivityTargets: targets
+        triggeredActivityRollAs: self
+        triggeredActivityConsume: true
+        triggeredActivityConfigure: true
+        autoConsume: false
+        forceConsumeDialog: always
+        forceRollDialog: default
+        forceDamageDialog: default
+        confirmTargets: default
+        autoTargetType: any
+        autoTargetAction: default
+        automationOnly: false
+        otherActivityCompatible: true
+        otherActivityAsParentType: true
+        identifier: ''
+        displayActivityName: false
+        rollMode: default
+        chooseEffects: false
+        toggleEffect: false
+        ignoreFullCover: false
+        targetMustBeSeen: false
+        removeChatButtons: default
+        magicEffect: false
+        magicDamage: false
+        noConcentrationCheck: false
+        skipConcentrationCheck: false
+        autoCEEffects: default
+      isOverTimeFlag: false
+      overTimeProperties:
+        saveRemoves: true
+        rollAs: target
+        preRemoveConditionText: ''
+        postRemoveConditionText: ''
+      regionBehavior:
+        enabled: false
+        dispositionFilter: -1
+        excludeSource: true
+        oncePerTurn: true
+        wallRestriction: none
+        regionVisibility: 2
+        attachToken: default
+        moveDistance: 0
+        moveDirection: away
+        moveTiming: start
+        templateOrigin: default
+        rules: []
+      regionLight:
+        enabled: false
+        dim: 0
+        bright: 0
+        color: null
+        alpha: 0.5
+        luminosity: 0.5
+        animationType: ''
+        animationSpeed: 5
+        animationIntensity: 5
+      otherActivityAsParentType: true
+      _id: VX4isiLH6V1iUa5Q
+  uses:
+    spent: 5
+    recovery: []
+    max: '5'
+  advancement: {}
+  description:
+    value: >-
+      <h3>Live By The Sword</h3><p>To see a Wendigo in battle inspires equal
+      parts awe and fear. With their monstrous strength and prodigious size,
+      their strikes can cleave men in twain with dizzying regularity. Strength
+      is not ordinarily notable for many warriors, however; there are many
+      Terrans, such as the Ursus, who can lay claim to formidable strength. What
+      sets the Wendigo aside is their sheer staying power; where others are worn
+      down by grinding conflict, the Wendigo are empowered by it, growing
+      mightier in a furor of violence until only silence remains. It is this
+      resilience that has led to their continuing success against the Collapsals
+      of the northern ice fields.</p><p>Once per Turn, when you kill a Creature
+      or score a Critical Hit against a hostile Creature, your Battlerage Tier
+      increases by 1, up to a maximum of 5. You gain a number of benefits based
+      on your current Battlerage Tier according to the table below; you also
+      gain the benefit of all lower Battlerage Tiers. At the end of your Turn,
+      if you have not dealt Damage to a hostile Creature that Turn, your
+      Battlerage Tier decreases by
+      1.</p><table><thead><tr><td><p>Battlerage</p></td><td><p>Effect</p></td></tr></thead><tbody><tr><td><p>Tier
+      0</p></td><td><p>You ignore the Two-Handed Property of all Melee Weapons.
+      However, Melee Weapons with the Two-Handed Property that you are wielding
+      with one hand have their die size reduced by one step
+      (d12&gt;d10&gt;d8&gt;d6&gt;d4).</p></td></tr><tr><td><p>Tier
+      1</p></td><td><p>At the beginning of your Turn, you regain 1 missing Hit
+      Point.</p></td></tr><tr><td><p>Tier 2</p></td><td><p>Your Walking Speed
+      increased by 10 feet.</p></td></tr><tr><td><p>Tier 3</p></td><td><p>The
+      first time each Turn you make a Melee Attack, that Attack is considered to
+      have the Deadly Property. If it already has this Property, the Critical
+      Range of that Attack is increased by 1.</p></td></tr><tr><td><p>Tier
+      4</p><p></p></td><td><p>When you reduce a Creature to 0 Hit Points with a
+      Melee Attack, you may choose another hostile Creature within your Reach
+      (no Action required). If their Armour Class is less than result of the
+      original Attack Roll, you cleave into them. You do not roll Damage for
+      this Attack; instead they take Damage equal to the Damage the first
+      Creature took that would have been in excess of their Hit
+      Points.</p></td></tr><tr><td><p>Tier 5</p></td><td><p>You have a Damage
+      Reduction of 3 against all
+      Damage.</p></td></tr></tbody></table><hr><p><strong>Semi-Automated:
+      </strong>Use the Activity on this Feature to gain Battlerage Tiers. All
+      Tiers except 4 are automated.</p>
+    chat: ''
+  identifier: live-by-the-sword
+  source:
+    revision: 1
+    rules: '2014'
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+  properties: []
+  requirements: ''
+  type:
+    value: race
+    subtype: ''
+effects:
+  - name: Battlerage (Tier 0)
+    img: icons/environment/wilderness/altar-hidden.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: flags.automated-conditions-5e.damage.modifyDenomination
+          type: ac5e
+          value: >-
+            modify=-1; name=One-Handing 2H Weapon; optinId=battlerage-0;
+            description=Damage Die decreased 1 Size; addTo=all; optin;
+            actionType.mwak && itemProperties.two
+          phase: initial
+          _id: ghlF6QxKHjGhLiwC
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: mkIUQ4MmAugNPOql
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: ''
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796490803311
+      modifiedTime: 1796491239478
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!z6GgzCCHqYNZWO5T.mkIUQ4MmAugNPOql'
+  - name: Battlerage (Tier 1)
+    img: icons/environment/wilderness/altar-hidden.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: flags.midi-qol.OverTime
+          type: custom
+          value: >-
+            turn=start, label=Battlerage (Tier 2), rollType=damage,
+            damageRoll=1, damageType=healing
+          phase: initial
+          _id: uO1XjkBLXKOaLoKn
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: '@item.uses.value =< 0'
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796491177866
+      modifiedTime: 1796492040048
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: H85za850GQmi4k2n
+    _key: '!items.effects!z6GgzCCHqYNZWO5T.H85za850GQmi4k2n'
+  - name: Battlerage (Tier 2)
+    img: icons/environment/wilderness/altar-hidden.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.movement.speeds.walk
+          type: add
+          value: '+10'
+          phase: initial
+          _id: Gd8oIb178yg92PDg
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: '@item.uses.value < 2'
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796491242067
+      modifiedTime: 1796492089547
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: jiHrFiHmSN036vNC
+    _key: '!items.effects!z6GgzCCHqYNZWO5T.jiHrFiHmSN036vNC'
+  - name: Battlerage (Tier 3)
+    img: icons/environment/wilderness/altar-hidden.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: flags.automated-conditions-5e.damage.bonus
+          type: ac5e
+          value: >-
+            bonus=@prof; name=Deadly Damage; oncePerTurn; actionType.mwak &&
+            !itemProperties.ded || actionType.msak && !itemProperties.ded
+          phase: initial
+          _id: VnEQFyrwJCcMfNQ9
+          conditions: '{}'
+          replacement: ''
+          priority: null
+        - key: flags.automated-conditions-5e.attack.criticalThreshold
+          type: ac5e
+          value: >-
+            threshold=-1; name=Battlerage Tier 3; description=+1 Crit Range for
+            naturally Deadly Attacks; oncePerTurn; actionType.mwak &&
+            itemProperties.ded || actionType.msak && itemProperties.ded
+          phase: initial
+          _id: 9aIErsEyn119cBKF
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: '@item.uses.value < 3'
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796491271012
+      modifiedTime: 1796492093864
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: 43X6B3i0xgpC5IPN
+    _key: '!items.effects!z6GgzCCHqYNZWO5T.43X6B3i0xgpC5IPN'
+  - name: Battlerage (Tier 4)
+    img: icons/environment/wilderness/altar-hidden.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: '@item.uses.value < 4'
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796491497716
+      modifiedTime: 1796492098349
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: zijRve2eImAAdmTT
+    _key: '!items.effects!z6GgzCCHqYNZWO5T.zijRve2eImAAdmTT'
+  - name: Battlerage (Tier 5)
+    img: icons/environment/wilderness/altar-hidden.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.traits.dm.amount.ALL
+          type: add
+          value: -3
+          phase: initial
+          _id: FgV10M58ErjCJHez
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.z6GgzCCHqYNZWO5T
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: '@item.uses.value < 5'
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796491514102
+      modifiedTime: 1796492231444
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _id: lf665ZsCDjreB3Lx
+    _key: '!items.effects!z6GgzCCHqYNZWO5T.lf665ZsCDjreB3Lx'
+sort: 0
+ownership:
+  default: 0
+  5XlrCO2NlPtd4MFQ: 3
+flags: {}
+_stats:
+  coreVersion: '14.369'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1796490600345
+  modifiedTime: 1796492266295
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!z6GgzCCHqYNZWO5T'

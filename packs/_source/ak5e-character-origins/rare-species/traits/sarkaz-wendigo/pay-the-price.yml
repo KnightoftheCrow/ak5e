@@ -1,0 +1,212 @@
+folder: ciZcidPgpiHgqL5p
+name: Pay The Price
+type: feat
+_id: nqK9a3WmaRhEZfp6
+img: icons/skills/wounds/injury-pain-body-orange.webp
+system:
+  activities:
+    KqvxFR49flxsbP5c:
+      type: utility
+      name: Ritualistic Cannibalism
+      _id: KqvxFR49flxsbP5c
+      img: ''
+      sort: 0
+      activation:
+        type: minute
+        override: false
+        condition: ''
+        value: 10
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: true
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: touch
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      useConditionText: ''
+      useConditionReason: ''
+      effectConditionText: ''
+      otherActivityId: none
+      macroData:
+        name: ''
+        command: ''
+      ignoreTraits:
+        idi: false
+        idr: false
+        idv: false
+        ida: false
+        idm: false
+      midiProperties:
+        ignoreTraits: []
+        triggeredActivityId: none
+        triggeredActivityConditionText: ''
+        triggeredActivityTargets: targets
+        triggeredActivityRollAs: self
+        triggeredActivityConsume: true
+        triggeredActivityConfigure: true
+        autoConsume: false
+        forceConsumeDialog: default
+        forceRollDialog: default
+        forceDamageDialog: default
+        confirmTargets: default
+        autoTargetType: any
+        autoTargetAction: default
+        automationOnly: false
+        otherActivityCompatible: true
+        otherActivityAsParentType: true
+        identifier: ''
+        displayActivityName: false
+        rollMode: default
+        chooseEffects: false
+        toggleEffect: false
+        ignoreFullCover: false
+        targetMustBeSeen: false
+        removeChatButtons: default
+        magicEffect: false
+        magicDamage: false
+        noConcentrationCheck: false
+        skipConcentrationCheck: false
+        autoCEEffects: default
+      isOverTimeFlag: false
+      overTimeProperties:
+        saveRemoves: true
+        rollAs: target
+        preRemoveConditionText: ''
+        postRemoveConditionText: ''
+      regionBehavior:
+        enabled: false
+        dispositionFilter: -1
+        excludeSource: true
+        oncePerTurn: true
+        wallRestriction: none
+        regionVisibility: 2
+        attachToken: default
+        moveDistance: 0
+        moveDirection: away
+        moveTiming: start
+        templateOrigin: default
+        rules: []
+      regionLight:
+        enabled: false
+        dim: 0
+        bright: 0
+        color: null
+        alpha: 0.5
+        luminosity: 0.5
+        animationType: ''
+        animationSpeed: 5
+        animationIntensity: 5
+      otherActivityAsParentType: true
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '1'
+  advancement: {}
+  description:
+    value: >-
+      <h3>Pay the Price</h3><p>Wendigo are amongst the most tied to witchcraft
+      of the Sarkaz subspecies, though few unaware of that would guess. As a
+      species driven by battle and blood, they understand well the core
+      principles of witchcraft; “cost”, and “intention”. A warrior is prepared
+      to pay a pound of flesh each time they steps onto the battlefield, using
+      their body to enact their intention. Witchcraft is, in practice, no
+      different. You gain the following
+      benefits:</p><ul><li><p><strong>Ritualistic Cannibalism.</strong> Once per
+      Long Rest, you can consume the flesh of a dead Elite or Leader Creature in
+      a 10 minute long Ritual, as if you were concentrating on an Art. If you do
+      so, the next time during that Long Rest that you would cast a Sarkaz Art
+      with a Casting Time of 10 Minutes, you can instead cast it
+      instantly.</p></li><li><p><strong>Bear your Own Cross.</strong> When you
+      cast an Sarkaz Art with “Altar of” in its name, you may choose to reduce
+      the duration of that casting of the Art to one hour. If you do, the
+      following changes to that casting of that Art occur:</p><ul><li><p>That
+      Art now requires Concentration.</p></li><li><p>Instead of creating an
+      Altar, you become the centre of that Art as if you were the
+      Altar.</p></li><li><p>You are ignored when checking which Creature is the
+      closest Creature to the “Altar”</p></li><li><p>You automatically pass all
+      Saving Throws against that
+      Art.</p></li></ul></li></ul><hr><p><strong>Cannot be Automated:
+      </strong>The Ritualistic Cannibalism Activity is just for tracking
+      purposes.</p>
+    chat: ''
+  identifier: pay-the-price
+  source:
+    revision: 1
+    rules: '2014'
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+  properties: []
+  requirements: ''
+  type:
+    value: race
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+  5XlrCO2NlPtd4MFQ: 3
+flags: {}
+_stats:
+  coreVersion: '14.369'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1796492279340
+  modifiedTime: 1796492450740
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!nqK9a3WmaRhEZfp6'
