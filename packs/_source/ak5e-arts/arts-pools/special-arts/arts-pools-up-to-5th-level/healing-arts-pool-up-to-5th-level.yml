@@ -35,8 +35,12 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.ak5e.ak5e-arts.Item.GU9ds85obdqS09Og
+          - optional: false
+            sort: 0
+            uuid: Compendium.ak5e.ak5e-arts.Item.GU9ds85obdqS09Og
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTolltheDea
             optional: false
+            sort: 0
         optional: false
         spell:
           ability: []
@@ -87,11 +91,14 @@ system:
       configuration:
         items:
           - optional: false
+            sort: 0
             uuid: Compendium.dnd5e.spells24.Item.phbsplBeaconofHo
           - optional: false
+            sort: 0
             uuid: Compendium.dnd5e.spells24.Item.phbsplMassHealin
-          - optional: false
-            uuid: Compendium.ak5e.ak5e-arts.Item.zhosE2rOMnoBnaoD
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAuraofVita
+            optional: false
+            sort: 0
         optional: false
         spell:
           ability: []
@@ -176,37 +183,22 @@ system:
       to Everything.)</p><table><thead><tr><td><p
       style="text-align:center"><strong>Arts Level</strong></p></td><td><p
       style="text-align:center"><strong>Arts</strong></p></td></tr></thead><tbody><tr><td><p>Cantrip</p></td><td><p>Abjure,
-      <strong>Toll the
-      Dead</strong></p></td></tr><tr><td><p>1st</p></td><td><p><span
+      <span style="text-decoration:underline"><span
+      style="text-decoration:underline">Toll the
+      Dead</span></span></p></td></tr><tr><td><p>1st</p></td><td><p><span
       style="text-decoration:underline"><span
       style="text-decoration:underline">Cure Wounds</span></span>, <span
       style="text-decoration:underline"><span
       style="text-decoration:underline">Healing
-      Word</span></span></p></td></tr><tr><td><p>2nd</p></td><td><p><span
+      Word</span></span></p></td></tr><tr><td><p>2nd</p></td><td><p>Aid,
+      Bolster, Lesser Restoration*, Prayer of Healing, Protection from Poison,
+      Warding Bond</p></td></tr><tr><td><p>3rd</p></td><td><p><span
       style="text-decoration:underline"><span
-      style="text-decoration:underline">Aid</span></span>, Bolster, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Lesser Restoration</span></span>*, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Prayer of Healing</span></span>, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Protection from Poison</span></span>,
-      <span style="text-decoration:underline"><span
-      style="text-decoration:underline">Warding
-      Bond</span></span></p></td></tr><tr><td><p>3rd</p></td><td><p><span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Aura of Vitality</span></span>, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Beacon of Hope</span></span>, <span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Mass Healing
-      Word</span></span></p></td></tr><tr><td><p>4th</p></td><td><p><span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Death
-      Ward</span></span></p></td></tr><tr><td><p><strong>5th</strong></p></td><td><p><span
-      style="text-decoration:underline"><span
-      style="text-decoration:underline">Greater Restoration</span></span>*, Mass
-      Cure Wounds</p></td></tr></tbody></table>
+      style="text-decoration:underline">Aura of Vitality</span></span>, Beacon
+      of Hope, Mass Healing
+      Word</p></td></tr><tr><td><p>4th</p></td><td><p>Death
+      Ward</p></td></tr><tr><td><p><strong>5th</strong></p></td><td><p>Greater
+      Restoration*, Mass Cure Wounds</p></td></tr></tbody></table>
     chat: ''
   identifier: healing-arts-pool
   source:
@@ -219,7 +211,6 @@ system:
     repeatable: false
     level: null
   properties:
-    - mgc
     - trait
   requirements: ''
   type:
@@ -239,7 +230,7 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.0.6
   createdTime: 1783356307003
-  modifiedTime: 1794852869756
+  modifiedTime: 1796494279165
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 ownership:
   default: 0

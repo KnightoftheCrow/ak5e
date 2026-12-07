@@ -1,5 +1,5 @@
 folder: rig7EWOgAgWj5uqh
-name: Snap Freeze (Action Save broken)
+name: Snap Freeze
 type: spell
 _id: FTBqTsgwINEQQYXS
 img: icons/magic/water/tendrils-ice-thorns.webp
@@ -175,11 +175,9 @@ effects:
     system:
       changes:
         - key: flags.midi-qol.OverTime
-          value: |-
-            turn=start,
-            actionSave=dialog,
-            saveAbility=con,
-            saveDC=@attributes.spell.dc
+          value: >-
+            turn=start, label=Snap Freeze, saveAbility=con, saveDC=0,
+            actionSave=dialog
           priority: 20
           type: override
           phase: initial
@@ -191,8 +189,8 @@ effects:
         item: Item.FTBqTsgwINEQQYXS
     disabled: false
     duration:
-      value: null
-      units: seconds
+      value: 1
+      units: hours
       expiry: null
       expired: false
     description: ''
@@ -216,18 +214,20 @@ effects:
         durationExpression: ''
         macroRepeat: none
         specialDuration: []
+        applicationMode: default
+        expiryMode: default
       core:
         overlay: false
     _stats:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
       createdTime: 1791733108173
-      modifiedTime: 1791733108173
+      modifiedTime: 1796662706930
     showIcon: 2
     start: null
     folder: null
@@ -241,11 +241,11 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
   systemVersion: 5.1.2
   createdTime: 1758563363515
-  modifiedTime: 1791733108172
+  modifiedTime: 1796662720271
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 sort: 0
 ownership:

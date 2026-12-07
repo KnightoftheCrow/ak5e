@@ -122,6 +122,7 @@ system:
         allowReplacements: false
         choices: []
         grants:
+          - armor:lgt
           - armor:lts
         mode: default
       level: 1
@@ -129,6 +130,7 @@ system:
       hint: ''
       flags: {}
       value: {}
+      classRestriction: ''
     veuGgff1UbMUHOMn:
       type: Trait
       _id: veuGgff1UbMUHOMn
@@ -167,11 +169,8 @@ system:
         items:
           - optional: false
             sort: 0
-            uuid: Compendium.world.spells--features.Item.yPx65cbfqnVvWeiT
-          - optional: false
-            sort: 0
-            uuid: Compendium.world.spells--features.Item.oSmkecXkYKAwgI4n
-          - uuid: Compendium.ak5e.ak5e-classes-and-features.Item.Qi4Mc2HB3snq2eE5
+            uuid: Compendium.ak5e.ak5e-classes-and-features.Item.OFlOmCTKXDxcd3Cm
+          - uuid: Compendium.ak5e.ak5e-classes-and-features.Item.R3ktgqFM5a9EFtDj
             optional: false
             sort: 0
         optional: false
@@ -198,56 +197,6 @@ system:
       hint: ''
       title: Skill Points
       classRestriction: ''
-    aZ8ZHr0bXRGaG2P0:
-      type: ItemChoice
-      _id: aZ8ZHr0bXRGaG2P0
-      configuration:
-        allowDrops: false
-        choices:
-          '1':
-            count: 1
-            replacement: false
-        pool:
-          - uuid: Compendium.ak5e.ak5e-items.Item.uJv6rhzPijvjHznJ
-          - uuid: Compendium.ak5e.ak5e-items.Item.Ildgv7odyqeahxmy
-          - uuid: Compendium.ak5e.ak5e-items.Item.cx7nNrpfLvAHIfmq
-          - uuid: Compendium.ak5e.ak5e-items.Item.XfS9C2RHzrrMdlip
-          - uuid: Compendium.ak5e.ak5e-items.Item.ZuHZkt1h2YP8lgwu
-          - uuid: Compendium.ak5e.ak5e-items.Item.SCHjE2T5gXZRtIpX
-          - uuid: Compendium.ak5e.ak5e-items.Item.K2HT1b80PeacbKTS
-          - uuid: Compendium.ak5e.ak5e-items.Item.96vApcsV1yyaPTyD
-          - uuid: Compendium.ak5e.ak5e-items.Item.QvzlfvutcIIezpDs
-          - uuid: Compendium.ak5e.ak5e-items.Item.gFr3mcd57Og1c0pZ
-          - uuid: Compendium.ak5e.ak5e-items.Item.Hs0mF5dzKXUqdAdP
-          - uuid: Compendium.ak5e.ak5e-items.Item.5l64laM4rk4Ivi0m
-          - uuid: Compendium.ak5e.ak5e-items.Item.YAl6BnAF78PaYlDX
-          - uuid: Compendium.ak5e.ak5e-items.Item.dqXsCaK1P0JhtYC4
-          - uuid: Compendium.ak5e.ak5e-items.Item.sIWoR9fKRrec9UfW
-          - uuid: Compendium.ak5e.ak5e-items.Item.Nng70cKI1btONIpk
-          - uuid: Compendium.ak5e.ak5e-items.Item.8kQVIEXNMpMwu0XE
-          - uuid: Compendium.ak5e.ak5e-items.Item.tDJPOjB3go7yh1at
-          - uuid: Compendium.ak5e.ak5e-items.Item.YRaUmzhRyxMbjH3U
-          - uuid: Compendium.ak5e.ak5e-items.Item.LL42rU6BBic45HZv
-          - uuid: Compendium.ak5e.ak5e-items.Item.0ft9PxeRW8FoUjgb
-          - uuid: Compendium.ak5e.ak5e-items.Item.3ZwLZuzf3LV0enqU
-          - uuid: Compendium.ak5e.ak5e-items.Item.IIulvylBDhw2Zz4F
-          - uuid: Compendium.ak5e.ak5e-items.Item.JAmRuAi1wbg4Zwdm
-          - uuid: Compendium.ak5e.ak5e-items.Item.wqd3yeo5ea2DAqD9
-          - uuid: Compendium.ak5e.ak5e-items.Item.YWNh0sRApVhTseeC
-          - uuid: Compendium.ak5e.ak5e-items.Item.yUbrNv1GkAtDTujE
-          - uuid: Compendium.ak5e.ak5e-items.Item.2MfZHPX5xtOxH4Zr
-        restriction:
-          list: []
-        spell: null
-        type: null
-      value:
-        added: {}
-        replaced: {}
-      title: 1x Toolkit you are Proficient with
-      hint: >-
-        <p>Choose one kit you are proficient with, or skip this and manually add
-        1300 LMD to your sheet</p>
-      flags: {}
     PTdZsu3qUMnfySJr:
       type: ItemChoice
       _id: PTdZsu3qUMnfySJr
@@ -270,6 +219,7 @@ system:
       title: A) Arts Wand OR B) Arts Staff
       hint: ''
       flags: {}
+      classRestriction: primary
     TObqt0Z70SJpMcRc:
       type: ItemChoice
       _id: TObqt0Z70SJpMcRc
@@ -280,14 +230,22 @@ system:
             count: 1
             replacement: false
         pool:
-          - uuid: Compendium.ak5e.ak5e-items.Item.yRwC4x79xE5iUW7K
-          - uuid: Compendium.ak5e.ak5e-items.Item.EXF9dlqFHPDHi3KF
-          - uuid: Compendium.ak5e.ak5e-items.Item.gQexKnwZdkamQcJ7
-          - uuid: Compendium.ak5e.ak5e-items.Item.Ve5i7MSi8dzq0UJG
-          - uuid: Compendium.ak5e.ak5e-items.Item.nkDWWkosdoJz2U6i
-          - uuid: Compendium.ak5e.ak5e-items.Item.FPznW6rW4nghDh1r
-          - uuid: Compendium.ak5e.ak5e-items.Item.ajnr0G1r5uS2J8BP
-          - uuid: Compendium.ak5e.ak5e-items.Item.DSudvLQbkLWPs6g8
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.FPznW6rW4nghDh1r
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.DSudvLQbkLWPs6g8
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.yRwC4x79xE5iUW7K
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.EXF9dlqFHPDHi3KF
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.ajnr0G1r5uS2J8BP
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.gQexKnwZdkamQcJ7
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.Ve5i7MSi8dzq0UJG
+          - sort: 0
+            uuid: Compendium.ak5e.ak5e-items.Item.nkDWWkosdoJz2U6i
         restriction:
           list: []
         spell: null
@@ -298,6 +256,7 @@ system:
       title: 1x Light Melee Weapon OR 1x Light Shield
       hint: <p>Choose 1x Light Melee Weapon OR 1x Light Shield</p>
       flags: {}
+      classRestriction: primary
     PM74DgTMHh4IN9H4:
       type: AbilityScoreImprovement
       level: 6
@@ -719,6 +678,101 @@ system:
         uuid: null
       level: 1
       hint: ''
+    J4cwcUyAmu28Y4Hl:
+      type: ItemGrant
+      _id: J4cwcUyAmu28Y4Hl
+      configuration:
+        items:
+          - uuid: Compendium.ak5e.ak5e-classes-and-features.Item.Qi4Mc2HB3snq2eE5
+            optional: false
+            sort: 0
+        optional: false
+        spell: null
+        sorting: m
+      value: {}
+      level: 1
+      hint: <p>All Creatures gain +Spellcasting Mod Damage to their Cantrips.</p>
+      flags: {}
+      name: 'Changes to Core Rules: Cantrips'
+    e12fjsdAVQV79Z4U:
+      type: ItemChoice
+      _id: e12fjsdAVQV79Z4U
+      configuration:
+        allowDrops: false
+        choices:
+          '1':
+            count: 1
+            replacement: false
+        pool:
+          - uuid: Compendium.ak5e.ak5e-items.Item.uJv6rhzPijvjHznJ
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.Ildgv7odyqeahxmy
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.cx7nNrpfLvAHIfmq
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.XfS9C2RHzrrMdlip
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.ZuHZkt1h2YP8lgwu
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.SCHjE2T5gXZRtIpX
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.K2HT1b80PeacbKTS
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.96vApcsV1yyaPTyD
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.QvzlfvutcIIezpDs
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.gFr3mcd57Og1c0pZ
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.Hs0mF5dzKXUqdAdP
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.5l64laM4rk4Ivi0m
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.YAl6BnAF78PaYlDX
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.dqXsCaK1P0JhtYC4
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.sIWoR9fKRrec9UfW
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.Nng70cKI1btONIpk
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.8kQVIEXNMpMwu0XE
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.tDJPOjB3go7yh1at
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.YRaUmzhRyxMbjH3U
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.LL42rU6BBic45HZv
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.0ft9PxeRW8FoUjgb
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.3ZwLZuzf3LV0enqU
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.IIulvylBDhw2Zz4F
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.JAmRuAi1wbg4Zwdm
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.wqd3yeo5ea2DAqD9
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.YWNh0sRApVhTseeC
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.yUbrNv1GkAtDTujE
+            sort: 0
+          - uuid: Compendium.ak5e.ak5e-items.Item.2MfZHPX5xtOxH4Zr
+            sort: 0
+        restriction:
+          list: []
+          school: []
+        spell: null
+        type: null
+        sorting: a
+      value:
+        added: {}
+        replaced: {}
+      hint: <p>Choose a Toolkit you are Proficient with.</p>
+      flags: {}
+      name: Choose 1x Tool Kit
+      classRestriction: primary
   description:
     value: >-
       <div id="p234" data-index="233" class="page"><div
@@ -1001,8 +1055,8 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.0.6
   createdTime: 1791203553264
-  modifiedTime: 1795066499826
-  lastModifiedBy: 0uWyGO80AlUQNkXL
+  modifiedTime: 1796487954819
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
   compendiumSource: null
   duplicateSource: null
   exportSource: null

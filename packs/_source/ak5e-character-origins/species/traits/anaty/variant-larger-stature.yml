@@ -1,0 +1,112 @@
+folder: kqvuv2G7bNqGA5cb
+name: 'Variant: Larger Stature'
+type: feat
+_id: UfbLThaImUovMp4N
+img: icons/creatures/mammals/rodent-rat-green.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <h3>Variant: Larger Stature</h3><p>When you choose this species, you can
+      choose for your size to be Medium. If you do, your base Walking Speed
+      decreases by 5ft, but you will have an easier time finding equipment in
+      your size.</p><hr><p><strong>Automated: </strong>If you chose for your
+      size to be small, this Feature does nothing.</p>
+    chat: ''
+  identifier: variant-larger-stature
+  source:
+    revision: 1
+    rules: '2014'
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+  properties: []
+  requirements: ''
+  type:
+    value: race
+    subtype: ''
+effects:
+  - name: Larger Stature Speed Decrease
+    img: icons/creatures/mammals/rodent-rat-green.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.ak5e.ak5e-character-origins.Item.UfbLThaImUovMp4N
+        behavior: null
+        message: null
+      changes:
+        - key: system.attributes.movement.speeds.walk
+          type: add
+          value: -5
+          phase: initial
+          _id: UhdSmiplC8TsHmwO
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '[{"k":"traits.size","o":"exact","v":"med"}]'
+      rider:
+        statuses: []
+    type: base
+    _id: r0BZCs5wYeIW1vJk
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: Compendium.ak5e.ak5e-character-origins.Item.UfbLThaImUovMp4N
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      dae:
+        disableCondition: ''
+        stackable: noneName
+        expiryMode: default
+        durationExpression: ''
+        macroRepeat: none
+        disableIncapacitated: false
+        specialDuration: []
+      core:
+        overlay: false
+    _stats:
+      coreVersion: '14.369'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1796488962006
+      modifiedTime: 1796489002751
+      lastModifiedBy: 5XlrCO2NlPtd4MFQ
+      compendiumSource: >-
+        Compendium.ak5e.ak5e-character-origins.Item.ncEQ4mpMenur6gzO.ActiveEffect.DTnnJbroTTEYV8UT
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!UfbLThaImUovMp4N.r0BZCs5wYeIW1vJk'
+sort: 0
+ownership:
+  default: 0
+  5XlrCO2NlPtd4MFQ: 3
+flags: {}
+_stats:
+  coreVersion: '14.369'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1796488893632
+  modifiedTime: 1796488956754
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!UfbLThaImUovMp4N'
