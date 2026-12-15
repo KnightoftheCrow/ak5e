@@ -1658,7 +1658,7 @@ system:
       the Damage Type associated with your chosen Standard Arts Pools, as shown
       in the table below.</p><table><tbody><tr><td><p><strong>Arts
       Pool</strong></p></td><td><p><strong>Damage
-      Type</strong></p></td></tr><tr><td><p>Corrosion</p></td><td><p>Acid</p></td></tr><tr><td><p>Crude</p></td><td><p>Force</p></td></tr><tr><td><p>Earth</p></td><td><p>Piercing</p></td></tr><tr><td><p>Electric</p></td><td><p>Lightning</p></td></tr><tr><td><p>Flame</p></td><td><p>Fire</p></td></tr><tr><td><p>Fluid</p></td><td><p>Bludgeoning</p></td></tr><tr><td><p>Frost</p></td><td><p>Cold</p></td></tr><tr><td><p>Light</p></td><td><p>Radiant</p></td></tr><tr><td><p>Psychic</p></td><td><p>Psychic</p></td></tr><tr><td><p>Spatial</p></td><td><p>Force</p></td></tr><tr><td><p>Wind</p></td><td><p>Slashing</p></td></tr></tbody></table><p><strong>Maverick.</strong>
+      Type</strong></p></td></tr><tr><td><p>Corrosion</p></td><td><p>Acid</p></td></tr><tr><td><p>Crude</p></td><td><p>Force</p></td></tr><tr><td><p>Earth</p></td><td><p>Bludgeoning</p></td></tr><tr><td><p>Electric</p></td><td><p>Lightning</p></td></tr><tr><td><p>Flame</p></td><td><p>Fire</p></td></tr><tr><td><p>Fluid</p></td><td><p>Piercing</p></td></tr><tr><td><p>Frost</p></td><td><p>Cold</p></td></tr><tr><td><p>Light</p></td><td><p>Radiant</p></td></tr><tr><td><p>Psychic</p></td><td><p>Psychic</p></td></tr><tr><td><p>Spatial</p></td><td><p>Force</p></td></tr><tr><td><p>Wind</p></td><td><p>Slashing</p></td></tr></tbody></table><p><strong>Maverick.</strong>
       When you cast an Art using Arts Points, you may replace any Damage Types
       on that Art with one of the Damage Types associated with one of your
       chosen Standard Arts Pools.</p><p><strong>Partially Automated:
@@ -2137,7 +2137,7 @@ effects:
         riders:
           statuses: []
       dae:
-        enableCondition: effects.some(e => e.name === "Fluid Arts Pool")
+        enableCondition: effects.some(e => e.name === "Earth Arts Pool")
         disableCondition: ''
         stackable: noneName
         showIcon: false
@@ -2148,17 +2148,19 @@ effects:
         durationExpression: ''
         macroRepeat: none
         specialDuration: []
+        applicationMode: default
+        expiryMode: default
       core:
         overlay: false
     _stats:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       createdTime: 1791203553372
-      modifiedTime: 1791733087396
+      modifiedTime: 1797362665416
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
     _id: jc6nSWxSn9lQfGbn
     start: null
@@ -2197,7 +2199,7 @@ effects:
         riders:
           statuses: []
       dae:
-        enableCondition: effects.some(e => e.name === "Earth Arts Pool")
+        enableCondition: effects.some(e => e.name === "Fluid Arts Pool")
         disableCondition: ''
         stackable: noneName
         showIcon: false
@@ -2208,17 +2210,19 @@ effects:
         durationExpression: ''
         macroRepeat: none
         specialDuration: []
+        applicationMode: default
+        expiryMode: default
       core:
         overlay: false
     _stats:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '14.368'
+      coreVersion: '14.369'
       systemId: dnd5e
       systemVersion: 6.0.6
       createdTime: 1791203553372
-      modifiedTime: 1791733087397
+      modifiedTime: 1797362680814
       lastModifiedBy: 5XlrCO2NlPtd4MFQ
     _id: dVwNBkTIipxinByF
     start: null
@@ -2959,10 +2963,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791203553370
-  modifiedTime: 1791733087395
+  modifiedTime: 1797362565946
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
 _key: '!items!fiaSN2yTAQnjWlrV'

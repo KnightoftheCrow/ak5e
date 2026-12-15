@@ -53,8 +53,11 @@ system:
       enchant:
         self: false
       restrictions:
-        allowMagical: false
-        categories: []
+        allowMagical: true
+        categories:
+          - lightM
+          - heavyM
+          - specialM
         properties: []
         type: weapon
       useConditionText: ''
@@ -204,8 +207,9 @@ system:
             number: 1
             denomination: 6
             bonus: ''
+            modifiers: []
             types:
-              - slashing
+              - thunder
             scaling:
               mode: whole
               number: 1
@@ -716,11 +720,11 @@ flags:
         - 2v6rptYTtxbagvtA
         - s3hpH5GAbdyVdlsx
 _stats:
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791479726043
-  modifiedTime: 1791479942409
+  modifiedTime: 1797362355674
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
   compendiumSource: null
   duplicateSource: null

@@ -53,8 +53,11 @@ system:
       enchant:
         self: false
       restrictions:
-        allowMagical: false
-        categories: []
+        allowMagical: true
+        categories:
+          - lightM
+          - heavyM
+          - specialM
         properties: []
         type: weapon
       useConditionText: ''
@@ -850,11 +853,11 @@ flags:
         - y6pcVLa7LpV52jyj
         - 2v6rptYTtxbagvtA
 _stats:
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791479714142
-  modifiedTime: 1791733108008
+  modifiedTime: 1797362130611
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
   compendiumSource: null
   duplicateSource: null

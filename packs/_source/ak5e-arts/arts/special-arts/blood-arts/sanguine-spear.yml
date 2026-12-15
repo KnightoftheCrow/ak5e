@@ -19,7 +19,7 @@ system:
         targets:
           - type: attribute
             value: (@scaling)d8
-            target: '@attributes.hp.value'
+            target: attributes.hp.value
             scaling:
               mode: amount
               formula: ''
@@ -123,6 +123,11 @@ system:
       attackRollPerTarget: default
       fumbleThreshold: 1
       name: Cast
+      img: ''
+      visibility:
+        level:
+          min: null
+          max: null
   uses:
     spent: 0
     recovery: []
@@ -179,20 +184,17 @@ system:
       special: ''
 effects: []
 flags:
-  dnd5e:
-    riders:
-      activity: []
-      effect: []
+  dnd5e: {}
 _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '13.347'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.1.2
+  systemVersion: 6.0.6
   createdTime: 1758563363515
-  modifiedTime: 1758563363515
-  lastModifiedBy: 9KtVYqHDTWORuJDZ
+  modifiedTime: 1797361871714
+  lastModifiedBy: 5XlrCO2NlPtd4MFQ
 sort: 0
 ownership:
   default: 0

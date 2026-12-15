@@ -24,13 +24,13 @@ system:
         override: false
       effects:
         - _id: XRKBzfAtYRQyvQuL
+          uuid: null
           level:
             min: null
             max: null
           riders:
             activity:
               - y6pcVLa7LpV52jyj
-              - PuXSmOybgEJ0WDRa
             effect: []
             item: []
       range:
@@ -52,8 +52,11 @@ system:
       enchant:
         self: false
       restrictions:
-        allowMagical: false
-        categories: []
+        allowMagical: true
+        categories:
+          - lightM
+          - heavyM
+          - specialM
         properties: []
         type: weapon
       useConditionText: ''
@@ -574,13 +577,12 @@ flags:
     riders:
       activity:
         - y6pcVLa7LpV52jyj
-        - PuXSmOybgEJ0WDRa
 _stats:
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791479718948
-  modifiedTime: 1791733108237
+  modifiedTime: 1797362143461
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
   compendiumSource: null
   duplicateSource: null

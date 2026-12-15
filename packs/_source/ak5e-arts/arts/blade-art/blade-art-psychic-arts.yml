@@ -52,8 +52,11 @@ system:
       enchant:
         self: false
       restrictions:
-        allowMagical: false
-        categories: []
+        allowMagical: true
+        categories:
+          - lightM
+          - heavyM
+          - specialM
         properties: []
         type: weapon
       useConditionText: ''
@@ -203,8 +206,9 @@ system:
             number: 1
             denomination: 6
             bonus: ''
+            modifiers: []
             types:
-              - fire
+              - psychic
             scaling:
               mode: whole
               number: 1
@@ -215,6 +219,7 @@ system:
             number: 1
             denomination: 6
             bonus: ''
+            modifiers: []
             types:
               - none
             scaling:
@@ -364,8 +369,9 @@ system:
             number: 1
             denomination: 6
             bonus: ''
+            modifiers: []
             types:
-              - fire
+              - psychic
             scaling:
               mode: whole
               number: 1
@@ -376,6 +382,7 @@ system:
             number: 2
             denomination: 6
             bonus: ''
+            modifiers: []
             types:
               - none
             scaling:
@@ -609,11 +616,11 @@ flags:
         - y6pcVLa7LpV52jyj
         - zZgqZMTrAfCz5Bxo
 _stats:
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791479722018
-  modifiedTime: 1791479914907
+  modifiedTime: 1797362375019
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
   compendiumSource: null
   duplicateSource: null

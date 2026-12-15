@@ -53,8 +53,11 @@ system:
       enchant:
         self: false
       restrictions:
-        allowMagical: false
-        categories: []
+        allowMagical: true
+        categories:
+          - lightM
+          - heavyM
+          - specialM
         properties: []
         type: weapon
       useConditionText: ''
@@ -208,8 +211,9 @@ system:
             number: 1
             denomination: 6
             bonus: ''
+            modifiers: []
             types:
-              - fire
+              - slashing
             scaling:
               mode: whole
               number: 1
@@ -450,7 +454,10 @@ system:
         override: false
       effects:
         - _id: iEJYvsRg1MMJPYOf
-          level: {}
+          uuid: null
+          level:
+            min: null
+            max: null
       flags: {}
       range:
         units: ft
@@ -500,8 +507,9 @@ system:
             number: 1
             denomination: 6
             bonus: ''
+            modifiers: []
             types:
-              - fire
+              - slashing
             scaling:
               mode: whole
               number: 1
@@ -804,11 +812,11 @@ flags:
         - 2v6rptYTtxbagvtA
         - xAZRHiNoTWhbqUlh
 _stats:
-  coreVersion: '14.368'
+  coreVersion: '14.369'
   systemId: dnd5e
-  systemVersion: 5.3.3
+  systemVersion: 6.0.6
   createdTime: 1791479724695
-  modifiedTime: 1791733107780
+  modifiedTime: 1797362382668
   lastModifiedBy: 5XlrCO2NlPtd4MFQ
   compendiumSource: null
   duplicateSource: null
